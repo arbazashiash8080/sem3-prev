@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECAP796 – Cyber Forensic | Question Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .site-header::after { content: 'DECAP796'; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="back-link"><span class="back-arrow">←</span> Back to Portal</a>
+      <div class="header-badge">DECAP796</div>
+      <h1 class="site-title">Cyber Forensic<br>Question Bank</h1>
+      <p class="site-subtitle">Syllabus-based predicted questions — no past paper exists for this code · includes the 89 notes-file review questions</p>
+      <div class="paper-legend">
+        <span class="legend-label">Papers:</span>
+        <span class="tag tag-p1">Must-prepare</span>
+        <span class="tag tag-p2">Likely</span>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-bar">
+    <button class="mobile-bar-btn" id="mobileMenuBtn" aria-label="Open units menu" aria-expanded="false">☰</button>
+    <span class="mobile-bar-title">DECAP796 · Cyber Forensic</span>
+    <button class="mobile-bar-btn" id="mobileSearchBtn" aria-label="Search questions">🔍</button>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header"><span class="sidebar-icon">📚</span><span>Units</span><button class="nav-toggle" id="navToggle" aria-label="Close units menu">✕</button></div>
+      <div class="sidebar-body" id="sidebarBody">
+      <nav class="unit-nav" id="unitNav">
+        <a href="#unit1" class="nav-item active" data-unit="1"><span class="nav-num">01</span><span class="nav-text">Key Technical Concepts</span></a>
+<a href="#unit2" class="nav-item" data-unit="2"><span class="nav-num">02</span><span class="nav-text">Digital Evidence Handling</span></a>
+<a href="#unit3" class="nav-item" data-unit="3"><span class="nav-num">03</span><span class="nav-text">Collecting Evidence</span></a>
+<a href="#unit4" class="nav-item" data-unit="4"><span class="nav-num">04</span><span class="nav-text">Understanding Computer Forensics</span></a>
+<a href="#unit5" class="nav-item" data-unit="5"><span class="nav-num">05</span><span class="nav-text">Windows System Artifacts</span></a>
+<a href="#unit6" class="nav-item" data-unit="6"><span class="nav-num">06</span><span class="nav-text">Anti-Forensics</span></a>
+<a href="#unit7" class="nav-item" data-unit="7"><span class="nav-num">07</span><span class="nav-text">Investigative Reports in Forensic Computer Investigations</span></a>
+<a href="#unit8" class="nav-item" data-unit="8"><span class="nav-num">08</span><span class="nav-text">Storage Devices &amp; Data Recovery Methods</span></a>
+<a href="#unit9" class="nav-item" data-unit="9"><span class="nav-num">09</span><span class="nav-text">Data Acquisition</span></a>
+<a href="#unit10" class="nav-item" data-unit="10"><span class="nav-num">10</span><span class="nav-text">Internet and Email Forensics</span></a>
+<a href="#unit11" class="nav-item" data-unit="11"><span class="nav-num">11</span><span class="nav-text">Network Forensics</span></a>
+<a href="#unit12" class="nav-item" data-unit="12"><span class="nav-num">12</span><span class="nav-text">Mobile Device Forensics</span></a>
+<a href="#unit13" class="nav-item" data-unit="13"><span class="nav-num">13</span><span class="nav-text">Understanding Network Forensics</span></a>
+<a href="#unit14" class="nav-item" data-unit="14"><span class="nav-num">14</span><span class="nav-text">Detailed Advanced Internet Forensics</span></a>
+      </nav>
+      <div class="sidebar-stats">
+        <div class="stat-item"><span class="stat-num" id="totalQCount">0</span><span class="stat-label">Questions</span></div>
+        <div class="stat-item"><span class="stat-num">2</span><span class="stat-label">Papers</span></div>
+        <div class="stat-item"><span class="stat-num">14</span><span class="stat-label">Units</span></div>
+      </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search questions…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" title="Clear">✕</button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All Papers</button>
+<button class="chip" data-filter="p1">Must-prepare</button>
+<button class="chip" data-filter="p2">Likely</button>
+        </div>
+      </div>
+      <div class="papers-strip">
+        <span class="papers-strip-label">Original papers:</span>
+        
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <span>🔎</span><br>No questions match your search.
+      </div>
+      <section class="unit-section" id="unit1">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 1</div>
+          <h2 class="unit-title">Key Technical Concepts: bits, bytes, number system, file extensions and segments, storage and memory, file systems.</h2>
+          <span class="unit-count" id="count-unit1"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What do you mean by bits and bytes? Explain with one example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain different types of number system with one example each.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Write steps to convert hexadecimal into decimal number system with suitable example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Convert the number 506₂₁₀ to the binary system.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Convert the binary number 11001011₂ to the decimal number system.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Describe the process of converting a decimal number into binary, octal, and hexadecimal representations. Provide step-by-step examples for each conversion and explain the relevance of these conversions in computer programming.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is a file extension? Give five examples and state what each one tells an investigator.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What are file segments? How do they help in identifying a file?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. Differentiate between primary storage and secondary storage with examples. Why does this difference matter in forensics?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Explain FAT, NTFS and ext file systems. How does the file system affect digital evidence recovery?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit2">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 2</div>
+          <h2 class="unit-title">Digital Evidence Handling: forensic investigation process, e-discovery, chain of custody, stochastic forensics, search &amp; seizure, evidence preservation, data &amp; case analysis, generating investigation report.</h2>
+          <span class="unit-count" id="count-unit2"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Why is maintaining the Chain of Custody crucial in forensic investigations, and what are the risks of a broken Chain of Custody?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the importance of Evidence Preservation in digital forensics and describe the best practices used to ensure data integrity.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How does E-Discovery assist in legal cases, and what challenges do investigators face during the process?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Describe Stochastic Forensics and provide an example of how it can be applied in a digital investigation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the step-by-step process of a digital forensic investigation from identification to reporting.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is search and seizure in digital forensics? What legal care must an investigator take?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the difference between data analysis and case analysis in a forensic investigation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the main sections of a forensic investigation report.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. List the information that must be recorded in a chain of custody form.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What are the rules of evidence? Why must digital evidence be authentic, accurate and complete?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit3">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 3</div>
+          <h2 class="unit-title">Collecting Evidence: cyber investigation, crime scenes and evidence, methodology, documenting the scene, chain of custody, cloning, live vs dead system, hashing; challenges: standards/controls, cloud forensics, SSDs.</h2>
+          <span class="unit-count" id="count-unit3"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the significance of the order of volatility in digital forensics?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Define &quot;hashing&quot; and explain its importance in cyber investigations.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the purpose of creating a forensic image of a hard drive?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the difference between a live system acquisition and a dead system acquisition?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the role of chain of custody in digital evidence?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the importance of documenting every step of a cyber forensic investigation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the role of encryption in cybercrime and cyber forensics?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. List three common types of cybercrime.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What are some common challenges faced by cyber forensic investigators?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What are some key ethical considerations for cyber forensic investigators?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>11. What is disk cloning in forensics? Explain the role of a write-blocker. What special challenges do cloud forensics and SSDs create for evidence collection?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit4">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 4</div>
+          <h2 class="unit-title">Understanding Computer Forensics: introduction, types &amp; characteristics, role of digital evidence, sources of potential evidence, forms of cyber crime, first responder, forensics expert, investigation procedures.</h2>
+          <span class="unit-count" id="count-unit4"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is computer forensics, and how is it different from other types of forensics?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the importance of the chain of custody in computer forensics. Why is it necessary?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Describe the role of a first responder in the investigation of a computer crime scene. What are the initial steps they should take?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What are the various sources of potential digital evidence in a computer forensics investigation? Give examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do computer forensics experts handle and preserve digital evidence during an investigation? Explain the process.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are some common forms of cybercrime, and how can digital evidence help in investigating these crimes?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Discuss the role of forensic software tools in computer forensics. Provide examples of such tools.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the main types and characteristics of computer forensics.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is the role of digital evidence in a court case?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Explain the standard investigation procedures followed by a forensics expert from the crime scene to the final report.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit5">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 5</div>
+          <h2 class="unit-title">Windows System Artifacts: deleted data, volatile/non-volatile information, Windows memory analysis, registry, cache, cookies, browser history, hibernation file, print spooling, metadata, link files, restore points and shadow copy.</h2>
+          <span class="unit-count" id="count-unit5"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the difference between volatile and non-volatile information?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How can metadata help in forensic investigations?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the significance of the Windows Registry in digital forensics.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the purpose of the print spooler, and how can it be useful in an investigation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Describe how web browser history analysis can assist in cybercrime investigations.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How can deleted data be recovered from a Windows system? Explain with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is memory analysis? What kind of evidence can be found in RAM?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is a hibernation file? How does it help a forensic investigator?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What are link files (shortcuts)? What evidence do they give about a user&#x27;s activity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What are restore points and shadow copies? How are they useful in recovering evidence?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit6">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 6</div>
+          <h2 class="unit-title">Anti-Forensics: hiding data, password attacks, password cracking methods, default password database, steganography, data destruction.</h2>
+          <span class="unit-count" id="count-unit6"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are the different methods used to hide data in digital files?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are the different types of password attacks? Provide examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Compare and contrast brute force attacks and dictionary attacks.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Why are default passwords considered a security risk?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is steganography, and how is it different from encryption?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain the common methods of data destruction used by criminals to remove evidence.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is a default password database? How do attackers use it?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. How can steganography be detected in images and audio files? Name any two detection tools.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What are password cracking tools? Give two examples and explain how they work.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the difference between anti-forensics and computer forensics? Give one example of each.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit7">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 7</div>
+          <h2 class="unit-title">Investigative Reports in Forensic Computer Investigations: introduction, report specifications, layout, guidelines, importance of consistency, aspects of a good report, dos and don&#x27;ts.</h2>
+          <span class="unit-count" id="count-unit7"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the primary purpose of an investigative report in forensic computer investigations?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. List any four essential sections typically included in the layout of a forensic investigative report.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Why is maintaining consistency important in forensic investigation reports?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is meant by the ‘chain of custody’ in the context of digital forensic investigations?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Mention three guidelines that should be followed while writing a forensic investigative report.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. State two ‘Dos’ and two ‘Don’ts’ of forensic computer investigations.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is an investigative proposal, and what key details should it contain before an investigation begins?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What are the specifications of a good forensic investigation report?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. List five qualities of a good forensic report.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. How is a forensic report presented as evidence in court? What is the role of the forensic expert as a witness?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit8">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 8</div>
+          <h2 class="unit-title">Storage Devices &amp; Data Recovery Methods: magnetic &amp; non-magnetic media, optical storage, working of HDD &amp; SSD.</h2>
+          <span class="unit-count" id="count-unit8"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Differentiate between magnetic and non-magnetic storage devices with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the working mechanism of an HDD in detail.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Describe the structure and functioning of an SSD.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Discuss various data recovery methods for logical and physical data loss.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What are the advantages and limitations of optical storage devices?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Compare SATA SSD and NVMe SSD in terms of performance and usage.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. List the main types of storage devices used in computers with one example each.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the data recovery tools used by forensic investigators. Give two examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is the difference between logical damage and physical damage to a storage device?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Why is data recovery from SSDs more difficult than from HDDs?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit9">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 9</div>
+          <h2 class="unit-title">Data Acquisition: file carving, data deletion and recovery methods/techniques, volatile data analysis, steganography and its types, case studies.</h2>
+          <span class="unit-count" id="count-unit9"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Define data acquisition in digital forensics. Describe its types with suitable examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is file carving? Explain the process and techniques involved in file carving.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Discuss the difference between data deletion and data recovery. How can forensic investigators retrieve deleted data?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the importance of volatile data analysis in a forensic investigation. What tools are commonly used for this purpose?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is steganography? Describe its various types and explain how it can be detected in forensic investigations.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Write a detailed note on slack space and its significance in data recovery.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Name any two data acquisition tools and explain how each one works.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is a write-blocker? Why is it used during data acquisition?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. How does hash verification prove that acquired data has not been changed?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Discuss a case study where data acquisition and file carving helped solve a cybercrime.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit10">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 10</div>
+          <h2 class="unit-title">Internet and Email Forensics: internet overview, role of web browser, email and cyber forensics, investigating email crimes, header analysis, tools to acquire email data, deleted emails, examining browsers.</h2>
+          <span class="unit-count" id="count-unit10"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the role of web browsers in cyber forensic investigations? Explain with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Discuss the significance of email forensics in cybercrime investigations. How can investigators trace email origins?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is email header analysis? Explain its importance in detecting email crimes.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. List and explain any two forensic tools used for acquiring and analyzing email data.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Describe the process of recovering deleted emails during a forensic investigation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How do forensic experts examine web browsers to gather internet activity evidence? List common types of browser data analyzed.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. List any four common email crimes.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What are email protocols? Explain SMTP, POP3 and IMAP in brief.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What browser artifacts can a forensic investigator examine? List any five.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Explain how webmail forensics is different from examining a local email client.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit11">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 11</div>
+          <h2 class="unit-title">Network Forensics: social engineering, network fundamentals, network security tools, network attacks.</h2>
+          <span class="unit-count" id="count-unit11"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is network forensics, and why is it important in cybersecurity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are some common types of social engineering attacks? Provide examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are the key components of a computer network?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is a Denial-of-Service (DoS) attack, and how does it affect network performance?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is phishing, and how can users identify and avoid phishing attacks?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. List any four types of network attacks other than DoS and phishing.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What are firewalls and intrusion detection systems? How do they help in network forensics?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is packet capture? Explain how tools like Wireshark are used in network forensics.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is the difference between a network attack and a network incident?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Explain the steps of incident response after a network attack is detected.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit12">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 12</div>
+          <h2 class="unit-title">Mobile Device Forensics: cellular networks, operating systems, cell phone evidence, cell phone forensic tools, GPS.</h2>
+          <span class="unit-count" id="count-unit12"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain the importance of Call Detail Records (CDRs) in cell phone forensics with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Describe the process and challenges involved in physical extraction of mobile device data.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How does GPS data help investigators in forensic cases? Provide a real-world incident.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the role of operating systems in cell phone forensics?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Compare and contrast logical and physical data extraction methods in mobile forensics.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Discuss how cell phone forensic tools like Cellebrite UFED or Oxygen Forensics assist in investigations.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Explain the working of cellular networks. What are the main generations of mobile networks?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What evidence can be collected from a SIM card?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. List any five types of evidence that can be recovered from a mobile phone.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What are the challenges of mobile forensics when data is stored in cloud backup?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit13">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 13</div>
+          <h2 class="unit-title">Understanding Network Forensics: preparing an investigation, network events &amp; traffic, tools, case studies.</h2>
+          <span class="unit-count" id="count-unit13"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is network forensics, and why is it important in cybersecurity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Describe the key steps involved in preparing for a network forensics investigation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What types of network events are commonly analyzed during a forensic investigation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the difference between network traffic analysis and packet analysis.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. List and explain any three tools used in network forensics.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How does network forensics help in identifying and preventing cyberattacks?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Explain how SIEM tools assist in network forensic analysis.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is the role of log files in a network forensic investigation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What challenges are commonly faced during a network forensics investigation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Discuss a real-life case study where network forensics played a key role in solving a cybercrime.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>11. Explain how packet capture tools like Wireshark and tcpdump are used to analyse network traffic in a forensic investigation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit14">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 14</div>
+          <h2 class="unit-title">Detailed Advanced Internet Forensics: browser data investigations, internet history recovery, cache reconstruction, reverse engineering of browser log data, in-private browsing and its implications, investigation techniques for internet technologies.</h2>
+          <span class="unit-count" id="count-unit14"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain the role of browser data in forensic investigations and provide examples of its use in criminal cases.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Discuss the process of internet history recovery and the tools used by forensic investigators to recover deleted browsing history.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is cache reconstruction, and how can it be used to uncover digital evidence even when a user attempts to delete their browsing history?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Describe the process of reverse engineering browser logs and how it can be used to trace a user&#x27;s online activity.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What are the implications of using in-private browsing or incognito mode, and how can forensic investigators recover data from these modes?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain the different investigation techniques and methods used to analyze internet technologies, including email forensics, cloud forensics, and network traffic analysis.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Where are browser artifacts stored on a Windows computer? List any four locations.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is timeline analysis in internet forensics?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. How do criminals try to remove browser evidence? Give three anti-forensic methods.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Discuss a case study where advanced internet forensics helped identify the criminal.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>DECAP796 — Cyber Forensic · Question Bank · 14 Units</p>
+    <p class="footer-note">Syllabus-based predicted questions — no past paper exists for this code.</p>
+  </div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

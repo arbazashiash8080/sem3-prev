@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECAP792 – Data Science Toolbox | Question Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .site-header::after { content: 'DECAP792'; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="back-link"><span class="back-arrow">←</span> Back to Portal</a>
+      <div class="header-badge">DECAP792</div>
+      <h1 class="site-title">Data Science Toolbox<br>Question Bank</h1>
+      <p class="site-subtitle">5 papers, 57 distinct questions — theory papers are headed DECAP781 (same subject, MBA code); only the practical paper is DECAP792-headed</p>
+      <div class="paper-legend">
+        <span class="legend-label">Papers:</span>
+        <span class="tag tag-p1">Assignments Dec 2023</span>
+        <span class="tag tag-p2">Exam Dec 2023</span>
+        <span class="tag tag-p3">Assignments Jun 2024</span>
+        <span class="tag tag-p4">Question Bank</span>
+        <span class="tag tag-p5">Practical Paper</span>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-bar">
+    <button class="mobile-bar-btn" id="mobileMenuBtn" aria-label="Open units menu" aria-expanded="false">☰</button>
+    <span class="mobile-bar-title">DECAP792 · Data Science Toolbox</span>
+    <button class="mobile-bar-btn" id="mobileSearchBtn" aria-label="Search questions">🔍</button>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header"><span class="sidebar-icon">📚</span><span>Units</span><button class="nav-toggle" id="navToggle" aria-label="Close units menu">✕</button></div>
+      <div class="sidebar-body" id="sidebarBody">
+      <nav class="unit-nav" id="unitNav">
+        <a href="#unit1" class="nav-item active" data-unit="1"><span class="nav-num">01</span><span class="nav-text">Introduction to Data Science</span></a>
+<a href="#unit2" class="nav-item" data-unit="2"><span class="nav-num">02</span><span class="nav-text">Data pre-processing</span></a>
+<a href="#unit3" class="nav-item" data-unit="3"><span class="nav-num">03</span><span class="nav-text">Various data preprocessing operations</span></a>
+<a href="#unit4" class="nav-item" data-unit="4"><span class="nav-num">04</span><span class="nav-text">Data Plotting and Visualization</span></a>
+<a href="#unit5" class="nav-item" data-unit="5"><span class="nav-num">05</span><span class="nav-text">Role of statistics in data science</span></a>
+<a href="#unit6" class="nav-item" data-unit="6"><span class="nav-num">06</span><span class="nav-text">Machine learning</span></a>
+<a href="#unit7" class="nav-item" data-unit="7"><span class="nav-num">07</span><span class="nav-text">Unsupervised learning</span></a>
+<a href="#unit8" class="nav-item" data-unit="8"><span class="nav-num">08</span><span class="nav-text">Supervised learning</span></a>
+<a href="#unit9" class="nav-item" data-unit="9"><span class="nav-num">09</span><span class="nav-text">Regression models</span></a>
+<a href="#unit10" class="nav-item" data-unit="10"><span class="nav-num">10</span><span class="nav-text">Weka</span></a>
+<a href="#unit11" class="nav-item" data-unit="11"><span class="nav-num">11</span><span class="nav-text">Excel data analysis</span></a>
+<a href="#unit12" class="nav-item" data-unit="12"><span class="nav-num">12</span><span class="nav-text">R tool</span></a>
+<a href="#unit13" class="nav-item" data-unit="13"><span class="nav-num">13</span><span class="nav-text">NumPy and Pandas</span></a>
+<a href="#unit14" class="nav-item" data-unit="14"><span class="nav-num">14</span><span class="nav-text">Machine learning packages in Python</span></a>
+      </nav>
+      <div class="sidebar-stats">
+        <div class="stat-item"><span class="stat-num" id="totalQCount">0</span><span class="stat-label">Questions</span></div>
+        <div class="stat-item"><span class="stat-num">5</span><span class="stat-label">Papers</span></div>
+        <div class="stat-item"><span class="stat-num">14</span><span class="stat-label">Units</span></div>
+      </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search questions…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" title="Clear">✕</button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All Papers</button>
+<button class="chip" data-filter="p1">Assignments Dec 2023</button>
+<button class="chip" data-filter="p2">Exam Dec 2023</button>
+<button class="chip" data-filter="p3">Assignments Jun 2024</button>
+<button class="chip" data-filter="p4">Question Bank</button>
+<button class="chip" data-filter="p5">Practical Paper</button>
+        </div>
+      </div>
+      <div class="papers-strip">
+        <span class="papers-strip-label">Original papers:</span>
+        
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <span>🔎</span><br>No questions match your search.
+      </div>
+      <section class="unit-section" id="unit1">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 1</div>
+          <h2 class="unit-title">Introduction to Data Science: why learn data science; lifecycle (data discovery, data preparation, model planning, model building, communicate results, operationalization); types of data analysis (descriptive, diagnostic, predictive, prescriptive).</h2>
+          <span class="unit-count" id="count-unit1"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q13. Using a real-world example, describe the complete life cycle of a data analytics project from data discovery to operationalization. What are the key steps and challenges at each stage?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q13; P4 Long Q13</div>
+          </div>
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(a). What are the main phases in the data analytics lifecycle?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(a); P4 Short Q1</div>
+          </div>
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(b). Explain the concept of data discovery in data science.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(b); P4 Short Q2</div>
+          </div>
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(j). What are the typical applications of big data in various industries?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(j); P4 Short Q10</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q9. Describe the challenges that may arise during the operationalization phase of the data analytics lifecycle and how they can be addressed.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q22. Define cloud computing.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q23. What is Hadoop?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q24. Define Apache Spark.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q27. What is predictive analytics?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p5">Practical Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>P5 Q1. In the data science life cycle, explain the key steps involved in the &quot;Model Planning&quot; phase. How does it contribute to the overall process of data analytics?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit2">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 2</div>
+          <h2 class="unit-title">Data pre-processing: introduction, data wrangling, data types and forms, possible data error types.</h2>
+          <span class="unit-count" id="count-unit2"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q20. Define SQL.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q21. What is database management system (DBMS)?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p5">Practical Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>P5 Q2. Define data pre-processing and elaborate on the different types of data errors that can occur in a dataset. Provide examples of each error type.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit3">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 3</div>
+          <h2 class="unit-title">Various data preprocessing operations: data cleaning, data integration, data transformation, data reduction, data discretization.</h2>
+          <span class="unit-count" id="count-unit3"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1 p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q1. Compare and contrast data reduction and data discretization techniques in data preprocessing. When would you choose one over the other, and what are the potential advantages and limitations of each?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q1; P1 Q14; P3 Q1; P4 Long Q1; P4 Long Q14; P4 Long Q19</div>
+          </div>
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(c). Explain the concept of data discretization.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(c); P4 Short Q3</div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q25. What is data cleaning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q26. Define feature engineering.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit4">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 4</div>
+          <h2 class="unit-title">Data Plotting and Visualization: visual encoding, data visualization software, libraries, basic and advanced tools, visualization types.</h2>
+          <span class="unit-count" id="count-unit4"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1 p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q7. Using a dataset of your choice, create a data visualization using appropriate visual encoding techniques and data visualization software. Explain your choice of visualization type and how it enhances data understanding.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q7; P3 Q7; P4 Long Q7; P4 Long Q25</div>
+          </div>
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(d). Name some popular data visualization software.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(d); P4 Short Q4</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q7. Provide an overview of KNIME as an analytics platform. What are the core components of KNIME, and how does it support data preparation and analysis?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q10. Elaborate on the significance of data visualization in data science. Discuss how effective data visualization can enhance data understanding and decision-making.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P3 Q5. Use Tableau to prepare data and create a data visualization. Import a data source, transform the data as needed, and build a basic visualization. Explain the steps you followed in creating the visualization.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P3 Q5; P4 Long Q23</div>
+          </div>
+          <div class="q-card" data-paper="p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P3 Q6. Discuss the features and advantages of the KNIME analytics platform. Explain the concept of nodes and workflows in KNIME. How does KNIME facilitate data preparation and analysis in a user-friendly manner?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P3 Q6; P4 Long Q24</div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q18. Define Tableau.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q19. Define Power BI.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p5">Practical Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>P5 Q3. Explain the significance of data visualization in the context of data science. Describe the basic tools used for data visualization and provide an example of a situation where advanced data visualization tools would be beneficial.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit5">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 5</div>
+          <h2 class="unit-title">Role of statistics in data science: hypothesis testing, null/alternative hypothesis, statistical significance, Type 1 and Type 2 errors, p-value, ANOVA, Chi-square test.</h2>
+          <span class="unit-count" id="count-unit5"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(e). [printed as &quot;(0)&quot; in the source] How is the p-value used in hypothesis testing?</p>
+              <p>P4 Short Q5. How is the p-value used in hypothesis testing?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(e); P4 Short Q5</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q6. Explore the types of statistical significance, including Type 1 and Type 2 errors, and provide examples of situations where these errors can have significant implications.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p5">Practical Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>P5 Q4. What is the role of hypothesis testing in data science? Define key terms such as null hypothesis, alternative hypothesis, and p-value. Provide an example of a business scenario where ANOVA (Analysis of Variance) would be an appropriate statistical test.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit6">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 6</div>
+          <h2 class="unit-title">Machine learning: introduction, types of techniques, learning problems and system, designing a learning system, concept of learning task.</h2>
+          <span class="unit-count" id="count-unit6"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1 p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q2. Choose a machine learning problem from a domain of your interest and outline the steps involved in designing a learning system for solving it. Describe the key considerations at each stage.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q2; P3 Q2; P4 Long Q2; P4 Long Q20</div>
+          </div>
+          <div class="q-card" data-paper="p1 p2 p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q8. Explain the fundamental differences between supervised, unsupervised, and reinforcement learning in machine learning. Provide examples of real-world applications for each type of learning.</p>
+              <p>P2 Q8. Introduce the concept of machine learning and its significance in data science. Differentiate between supervised, unsupervised, and reinforcement learning.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q8; P2 Q8; P3 Q8; P4 Long Q8; P4 Long Q26</div>
+          </div>
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(f). Name two types of machine learning techniques.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(f); P4 Short Q6</div>
+          </div>
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(i). What is the purpose of Data Robot in data science, and how does it differ from other tools?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(i); P4 Short Q9</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q3. Introduce DataRobot as an automated machine learning platform. How does it simplify the process of building and deploying machine learning models, and what are its key features for data scientists and analysts?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit7">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 7</div>
+          <h2 class="unit-title">Unsupervised learning: clustering algorithms, K-Means, K-mode, K-median, performance measures of clustering.</h2>
+          <span class="unit-count" id="count-unit7"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q11. What is unsupervised learning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q30. Define clustering.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p5">Practical Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>P5 Q5. Define unsupervised learning and focus on the performance measures of clustering. Explain the concepts of K Means, K mode, and K median algorithms. Provide a scenario where these clustering algorithms would be applicable.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit8">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 8</div>
+          <h2 class="unit-title">Supervised learning: classification algorithms, KNN (k-nearest neighbors), Naïve Bayes, cross-validation and metrics.</h2>
+          <span class="unit-count" id="count-unit8"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1 p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q3. Using a dataset of your choice, apply the K-Nearest Neighbors (KNN) algorithm for classification. Describe the steps involved, including the selection of the value of &#x27;k.&#x27; Evaluate the model&#x27;s performance using appropriate metrics.</p>
+              <p>P2 Q2. Explain the K-Nearest Neighbors (KNN) algorithm in detail. How does it work, and what are the key factors to consider when choosing the value of &#x27;k&#x27; in KNN? Provide a real-world example of how KNN can be applied in a classification problem.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q3; P2 Q2; P4 Long Q3</div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q29. What is classification in machine learning?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit9">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 9</div>
+          <h2 class="unit-title">Regression models: types of regression, machine linear regression, machine logistic regression, regularization, performance metrics.</h2>
+          <span class="unit-count" id="count-unit9"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1 p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q4. Describe the key differences between machine linear regression and machine logistic regression. Provide examples of scenarios where each type of regression is commonly used and discuss the significance of performance metrics in regression analysis.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q4; P1 Q10; P1 Q16; P3 Q4; P4 Long Q4; P4 Long Q10; P4 Long Q16; P4 Long Q22</div>
+          </div>
+          <div class="q-card" data-paper="p1 p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q9. Perform a machine linear regression analysis on a dataset containing relevant variables. Interpret the coefficients, assess model accuracy, and explain how regularization techniques can be applied to improve the model&#x27;s performance.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q9; P1 Q15; P3 Q3; P4 Long Q9; P4 Long Q15; P4 Long Q21</div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q28. Define regression analysis.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit10">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 10</div>
+          <h2 class="unit-title">Weka: introduction, data import, choosing model (algorithm), hands-on analysis of clustering and classification algorithms.</h2>
+          <span class="unit-count" id="count-unit10"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(g). Briefly describe the steps involved in analyzing clustering and classification algorithms in Weka.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(g); P4 Short Q7</div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit11">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 11</div>
+          <h2 class="unit-title">Excel data analysis: Data Analysis ToolPak, descriptive statistics, ANOVA, regression, histogram.</h2>
+          <span class="unit-count" id="count-unit11"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q5. Explain the role of the Data Analysis Tool Pack in Microsoft Excel. Provide examples of situations where it can be particularly useful for data analysis tasks.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit12">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 12</div>
+          <h2 class="unit-title">R tool: R, RStudio, R data structures (vectors, character strings, matrices, lists, dataframe), R programming structure.</h2>
+          <span class="unit-count" id="count-unit12"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q1(h). What is RStudio, and how does it relate to R programming?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P2 Q1(h); P4 Short Q8</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q4. Discuss the significance of data import in the context of data science. What are the common methods and packages used in R for importing data from various sources, and why is it essential for data analysis?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P3 Q9. Write R code to create a dataframe and perform basic data manipulation operations using R&#x27;s data structures (e.g., vectors, matrices, dataframes). Provide examples of how these operations can be useful in data analysis.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P3 Q9; P4 Long Q27</div>
+          </div>
+          <div class="q-card" data-paper="p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P3 Q10. Describe the significance of R and RStudio in the context of data science. Explain the key differences between various R data structures, such as vectors, matrices, and dataframes, and how they are used in data analysis.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P3 Q10; P4 Long Q28</div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q13. What is R programming?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit13">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 13</div>
+          <h2 class="unit-title">NumPy and Pandas: Python, NumPy, Python data types, Pandas for data analysis, data indexing and selection (Series, DataFrame), missing data in Pandas, handling missing data.</h2>
+          <span class="unit-count" id="count-unit13"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1 p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q5. Using Python&#x27;s NumPy and Pandas libraries, load a sample dataset, and perform data indexing and selection operations. Provide specific code examples for selecting data in both a Pandas Series and a Pandas DataFrame.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q5; P1 Q11; P1 Q17; P3 Q11; P4 Long Q5; P4 Long Q11; P4 Long Q17; P4 Long Q29</div>
+          </div>
+          <div class="q-card" data-paper="p1 p3 p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignments Dec 2023</span><span class="tag tag-p3">Assignments Jun 2024</span><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P1 Q6. Explain the role of NumPy and Pandas in data analysis with Python. Describe the fundamental data types used in Python and how NumPy enhances data manipulation capabilities. Discuss common techniques for handling missing data in Pandas.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Also in: P1 Q6; P1 Q12; P1 Q18; P3 Q12; P4 Long Q6; P4 Long Q12; P4 Long Q18; P4 Long Q30</div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q12. Define Python in data science.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q14. Define Jupyter Notebook.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q15. What is NumPy?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q16. Define Pandas library.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit14">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 14</div>
+          <h2 class="unit-title">Machine learning packages in Python: data import, visualization with Matplotlib (line and scatter plots), Seaborn, heatmap, Scikit-learn.</h2>
+          <span class="unit-count" id="count-unit14"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">Exam Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>P2 Q11. Describe the process of data import in Python for machine learning tasks. How can libraries like pandas and scikit-learn assist in data preprocessing and transformation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p4">Question Bank</span></div>
+            </div>
+            <div class="q-body">
+              <p>P4 Short Q17. What is Matplotlib?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>DECAP792 — Data Science Toolbox · Question Bank · 14 Units</p>
+    <p class="footer-note">Theory papers are headed DECAP781 (MBA code, same subject); only the practical paper is headed DECAP792. 115 entries merged into 57 distinct questions.</p>
+  </div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECAP660 – Network Administration | Question Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .site-header::after { content: 'DECAP660'; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="back-link"><span class="back-arrow">←</span> Back to Portal</a>
+      <div class="header-badge">DECAP660</div>
+      <h1 class="site-title">Network Administration<br>Question Bank</h1>
+      <p class="site-subtitle">Syllabus-based predicted questions — no past paper exists for this code</p>
+      <div class="paper-legend">
+        <span class="legend-label">Papers:</span>
+        <span class="tag tag-p1">Must-prepare</span>
+        <span class="tag tag-p2">Likely</span>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-bar">
+    <button class="mobile-bar-btn" id="mobileMenuBtn" aria-label="Open units menu" aria-expanded="false">☰</button>
+    <span class="mobile-bar-title">DECAP660 · Network Administration</span>
+    <button class="mobile-bar-btn" id="mobileSearchBtn" aria-label="Search questions">🔍</button>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header"><span class="sidebar-icon">📚</span><span>Units</span><button class="nav-toggle" id="navToggle" aria-label="Close units menu">✕</button></div>
+      <div class="sidebar-body" id="sidebarBody">
+      <nav class="unit-nav" id="unitNav">
+        <a href="#unit1" class="nav-item active" data-unit="1"><span class="nav-num">01</span><span class="nav-text">Networking Basics</span></a>
+<a href="#unit2" class="nav-item" data-unit="2"><span class="nav-num">02</span><span class="nav-text">Ethernet Networking</span></a>
+<a href="#unit3" class="nav-item" data-unit="3"><span class="nav-num">03</span><span class="nav-text">Ethernet Cabling</span></a>
+<a href="#unit4" class="nav-item" data-unit="4"><span class="nav-num">04</span><span class="nav-text">IP Addressing</span></a>
+<a href="#unit5" class="nav-item" data-unit="5"><span class="nav-num">05</span><span class="nav-text">Subnetting</span></a>
+<a href="#unit6" class="nav-item" data-unit="6"><span class="nav-num">06</span><span class="nav-text">IOS</span></a>
+<a href="#unit7" class="nav-item" data-unit="7"><span class="nav-num">07</span><span class="nav-text">Configuring IP Routing</span></a>
+<a href="#unit8" class="nav-item" data-unit="8"><span class="nav-num">08</span><span class="nav-text">Router Configuration — RIP, EIGRP, OSPF</span></a>
+<a href="#unit9" class="nav-item" data-unit="9"><span class="nav-num">09</span><span class="nav-text">Layer-2 Switching</span></a>
+<a href="#unit10" class="nav-item" data-unit="10"><span class="nav-num">10</span><span class="nav-text">VLAN Configuration</span></a>
+<a href="#unit11" class="nav-item" data-unit="11"><span class="nav-num">11</span><span class="nav-text">Access Control Lists (ACLs)</span></a>
+<a href="#unit12" class="nav-item" data-unit="12"><span class="nav-num">12</span><span class="nav-text">NAT</span></a>
+<a href="#unit13" class="nav-item" data-unit="13"><span class="nav-num">13</span><span class="nav-text">Application-Layer Protocols</span></a>
+<a href="#unit14" class="nav-item" data-unit="14"><span class="nav-num">14</span><span class="nav-text">Network Security</span></a>
+      </nav>
+      <div class="sidebar-stats">
+        <div class="stat-item"><span class="stat-num" id="totalQCount">0</span><span class="stat-label">Questions</span></div>
+        <div class="stat-item"><span class="stat-num">2</span><span class="stat-label">Papers</span></div>
+        <div class="stat-item"><span class="stat-num">14</span><span class="stat-label">Units</span></div>
+      </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search questions…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" title="Clear">✕</button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All Papers</button>
+<button class="chip" data-filter="p1">Must-prepare</button>
+<button class="chip" data-filter="p2">Likely</button>
+        </div>
+      </div>
+      <div class="papers-strip">
+        <span class="papers-strip-label">Original papers:</span>
+        
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <span>🔎</span><br>No questions match your search.
+      </div>
+      <section class="unit-section" id="unit1">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 1</div>
+          <h2 class="unit-title">Networking Basics: internetworking, layered approach, OSI reference model, TCP/IP architecture, network access / internet / transport / application layers, addressing in TCP/IP.</h2>
+          <span class="unit-count" id="count-unit1"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is internetworking? Why do we need it?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the OSI reference model. Describe the function of each of its seven layers.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the TCP/IP model and compare it with the OSI model.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is an IP address? What is the difference between IPv4 and IPv6?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the role of addressing in networking. What are MAC addresses and IP addresses?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is a protocol? Give four examples of network protocols.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the difference between a LAN, a MAN and a WAN?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain how data travels from one computer to another across a network, layer by layer.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What are the main functions of the transport layer?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is encapsulation and de-encapsulation in networking?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit2">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 2</div>
+          <h2 class="unit-title">Ethernet Networking: collision domain, broadcast domain, half/full duplex, Ethernet addressing, frames, physical layer, data encapsulation, three-layer hierarchical model.</h2>
+          <span class="unit-count" id="count-unit2"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a collision domain? How does it affect network performance?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is a broadcast domain? How is it different from a collision domain?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain half-duplex and full-duplex communication with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain Ethernet addressing. What is a MAC address and how is it used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the structure of an Ethernet frame. What is encapsulation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the three-layer hierarchical model in network design?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is CSMA/CD? How does it handle collisions?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the difference between a hub, a switch and a router.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What are the advantages of full-duplex Ethernet over half-duplex Ethernet?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the role of the data link layer in Ethernet networking?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit3">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 3</div>
+          <h2 class="unit-title">Ethernet Cabling: coaxial, twisted-pair (straight-through, crossover, rolled), fibre-optic (reflection/refraction, single mode, multimode step index, multimode graded index).</h2>
+          <span class="unit-count" id="count-unit3"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is coaxial cable? Where is it used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain twisted-pair cabling. What is the difference between UTP and STP?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between straight-through, crossover and rolled cables? When is each one used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain fibre optic cable. What is the difference between single-mode and multimode fibre?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What are the advantages and disadvantages of fibre optic cable over copper cable?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the maximum length limit of twisted-pair cable? Why does the limit exist?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What are the T568A and T568B wiring standards?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. How do you choose the right cable type for connecting two switches, a PC to a switch, and a PC to a router?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is attenuation and crosstalk in cabling?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is a patch panel? What is its use in a network?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit4">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 4</div>
+          <h2 class="unit-title">IP Addressing: basics, types, IPv4, classful addressing, IPv4 classes and address types, classless addressing, troubleshooting.</h2>
+          <span class="unit-count" id="count-unit4"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain IPv4 addressing. What are the five classes of IPv4 addresses?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the difference between classful and classless addressing?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain public and private IP addresses. Give the private address ranges.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is a subnet mask? How does it divide a network into network and host parts?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do you find the network address, broadcast address and usable host range of a given IP address?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is an APIPA address? When does a computer get one?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the difference between a unicast, multicast and broadcast address?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the common problems in IP addressing and how to troubleshoot them.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is loopback address 127.0.0.1 used for?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the difference between IPv4 and IPv6 addressing?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit5">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 5</div>
+          <h2 class="unit-title">Subnetting: basics, IP subnet-zero, creating subnets, subnet masks, powers of 2, CIDR, subnetting Class A/B/C, FLSM, VLSM, summarisation.</h2>
+          <span class="unit-count" id="count-unit5"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is subnetting? Why do we subnet a network?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is subnet-zero? Why was it not used in earlier networks?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the steps to subnet a Class C network into 4 subnets with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain CIDR notation. How is it different from classful addressing?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is VLSM? Explain with an example how it saves IP addresses.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the difference between FLSM and VLSM?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is route summarisation? Why is it used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Subnet the network 192.168.1.0/24 into 8 subnets. Give the subnet address, broadcast address and host range of the first two subnets.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. How many usable hosts are there in a /26 network?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Explain the steps to design a subnetting plan for a company with three departments needing 50, 25 and 10 hosts.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit6">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 6</div>
+          <h2 class="unit-title">IOS: user interface, CLI, basic commands, configuration modes, CLI prompts, editing/help, router and switch admin configurations, backing up and restoring IOS.</h2>
+          <span class="unit-count" id="count-unit6"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is Cisco IOS? What is its role in a router and a switch?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the different modes of the Cisco CLI: user EXEC, privileged EXEC and global configuration mode.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between the commands &#x27;enable&#x27; and &#x27;configure terminal&#x27;?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the basic administrative configuration of a router: hostname, passwords, banner and interfaces.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do you back up and restore the IOS image and the running configuration of a router?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the difference between running-config and startup-config?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. List any five commonly used CLI commands with their purpose.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is the use of the &#x27;show running-config&#x27; command?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. Explain the steps to set up a new router for the first time using the CLI.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the console port? How is it used to access a router?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit7">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 7</div>
+          <h2 class="unit-title">Configuring IP Routing: routing process, packet-forwarding, static/default/dynamic routing, IGP, EGP, autonomous system, administrative distances, distance-vector / link-state / hybrid protocols.</h2>
+          <span class="unit-count" id="count-unit7"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain the packet-forwarding process in a router step by step.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is static routing? Explain its advantages and disadvantages.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is a default route? When is it used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain dynamic routing. How is it different from static routing?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What are IGP and EGP? Give one example of each.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is an autonomous system (AS) in routing?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is administrative distance? Why does it matter when two routing protocols give different routes?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Compare distance-vector, link-state and hybrid routing protocols.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is a routing table? What information does it contain?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the difference between a directly connected route and a static route?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit8">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 8</div>
+          <h2 class="unit-title">Router Configuration — RIP, EIGRP, OSPF: RIPv1 and RIPv2, EIGRP, OSPF (terminology, operations).</h2>
+          <span class="unit-count" id="count-unit8"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain RIPv1 and RIPv2. What are the differences between them?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain how EIGRP works. What are its main features and advantages?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain OSPF. How does it build its routing table using link-state advertisements?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the difference between RIP, EIGRP and OSPF?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the steps to configure RIPv2 on a router with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is a neighbour table in EIGRP? How are neighbours discovered?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the maximum hop count in RIP? Why is it a limitation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the steps to configure OSPF on a router with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is an OSPF area? Why is a network divided into areas?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the DUAL algorithm in EIGRP?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit9">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 9</div>
+          <h2 class="unit-title">Layer-2 Switching: switching services, address learning, forward/filter decisions, port security, loop avoidance, limitations.</h2>
+          <span class="unit-count" id="count-unit9"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain how a switch learns MAC addresses. What is the MAC address table?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the forward/filter decision of a switch with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is a broadcast storm? How does a switch prevent it?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain loop avoidance in switching. What is Spanning Tree Protocol (STP)?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is port security? How does it protect a switch?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain the steps to configure a Layer-2 switch: hostname, passwords, IP address and port security.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the difference between a switch and a hub?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is flooding in switching? When does a switch flood a frame?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What happens when a switch receives a frame with an unknown destination MAC address?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the difference between store-and-forward and cut-through switching?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit10">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 10</div>
+          <h2 class="unit-title">VLAN Configuration: basics, broadcast control, configuring VLAN interfaces, frame tagging, VLAN identification methods, inter-VLAN routing.</h2>
+          <span class="unit-count" id="count-unit10"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a VLAN? Why do we create VLANs?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain how VLANs control broadcast domains in a network.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain frame tagging. What is the difference between an access port and a trunk port?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain inter-VLAN routing. How do VLANs on different networks communicate?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the steps to configure VLANs on a switch with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is a native VLAN?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is VTP? What is its use?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. A company has three departments — Sales, HR and Accounts. Design a VLAN plan for them and explain the configuration steps.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is the difference between a static VLAN and a dynamic VLAN?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is a voice VLAN?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit11">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 11</div>
+          <h2 class="unit-title">Access Control Lists (ACLs): introduction, wildcard masking, named, standard, extended ACLs, monitoring ACLs.</h2>
+          <span class="unit-count" id="count-unit11"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is an access control list (ACL)? Why is it used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain standard ACLs. How do you configure a standard ACL with an example?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain extended ACLs. How are they different from standard ACLs?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is wildcard masking? How is it different from a subnet mask?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain named ACLs. What are their advantages over numbered ACLs?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Where should a standard ACL and an extended ACL be placed in a network? Why?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the implicit deny rule in ACLs?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Write an extended ACL to block Telnet traffic from the Sales network to the HR server but allow all other traffic.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. How do you monitor and verify ACLs on a router?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the difference between an inbound and an outbound ACL?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit12">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 12</div>
+          <h2 class="unit-title">NAT: private/public addresses, terminology, types, static NAT, dynamic NAT, PAT, verification.</h2>
+          <span class="unit-count" id="count-unit12"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is NAT? Why do we need it?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain static NAT with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain dynamic NAT. How is it different from static NAT?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is PAT (port address translation)? How does it allow many private addresses to share one public address?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the difference between a private IP address and a public IP address?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain the steps to configure NAT and PAT on a router with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is inside local, inside global, outside local and outside global address in NAT?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. How do you verify NAT on a router? Which commands are used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What are the advantages and disadvantages of NAT?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is NAT overload? When is it used?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit13">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 13</div>
+          <h2 class="unit-title">Application-Layer Protocols: WWW, HTTP, DHCP, TELNET, DNS, FTP, email, SMTP, POP3, IMAP4.</h2>
+          <span class="unit-count" id="count-unit13"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the World Wide Web? How does it work?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain HTTP. How does a web browser get a web page from a server?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is DHCP? Explain the four-step DHCP process (DORA).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain DNS. How does a domain name get converted into an IP address?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain FTP. How is a file transferred between a client and a server?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is Telnet? Why is SSH preferred over Telnet today?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Explain email protocols: SMTP, POP3 and IMAP4. How are they different?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. A new computer joins a network. Explain how DHCP gives it an IP address step by step.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is the difference between HTTP and HTTPS?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the role of the application layer in the OSI model?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit14">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 14</div>
+          <h2 class="unit-title">Network Security: cryptography, symmetric/asymmetric cryptography, IPSec (transport/tunnel mode), VPNs, firewalls.</h2>
+          <span class="unit-count" id="count-unit14"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is network security? Why is it important?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain symmetric cryptography and asymmetric cryptography with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is IPSec? Explain transport mode and tunnel mode.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is a VPN? How does it protect data over the internet?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain firewalls. What are the main types of firewalls?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the difference between a firewall and an antivirus?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is encryption? How is it different from hashing?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the steps to set up a secure remote connection to a company network using a VPN.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is a security policy? Give four examples of rules in a network security policy.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is an intrusion detection system (IDS)? How does it work?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>DECAP660 — Network Administration · Question Bank · 14 Units</p>
+    <p class="footer-note">Syllabus-based predicted questions — no past paper exists for this code.</p>
+  </div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

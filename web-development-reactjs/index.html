@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECAP511 – Web Development Using ReactJS | Question Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .site-header::after { content: 'DECAP511'; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="back-link"><span class="back-arrow">←</span> Back to Portal</a>
+      <div class="header-badge">DECAP511</div>
+      <h1 class="site-title">Web Development Using ReactJS<br>Question Bank</h1>
+      <p class="site-subtitle">Syllabus-based predicted questions — no past paper exists for this code</p>
+      <div class="paper-legend">
+        <span class="legend-label">Papers:</span>
+        <span class="tag tag-p1">Must-prepare</span>
+        <span class="tag tag-p2">Likely</span>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-bar">
+    <button class="mobile-bar-btn" id="mobileMenuBtn" aria-label="Open units menu" aria-expanded="false">☰</button>
+    <span class="mobile-bar-title">DECAP511 · Web Development Using ReactJS</span>
+    <button class="mobile-bar-btn" id="mobileSearchBtn" aria-label="Search questions">🔍</button>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header"><span class="sidebar-icon">📚</span><span>Units</span><button class="nav-toggle" id="navToggle" aria-label="Close units menu">✕</button></div>
+      <div class="sidebar-body" id="sidebarBody">
+      <nav class="unit-nav" id="unitNav">
+        <a href="#unit1" class="nav-item active" data-unit="1"><span class="nav-num">01</span><span class="nav-text">JavaScript Fundamentals</span></a>
+<a href="#unit2" class="nav-item" data-unit="2"><span class="nav-num">02</span><span class="nav-text">Introduction to React Framework</span></a>
+<a href="#unit3" class="nav-item" data-unit="3"><span class="nav-num">03</span><span class="nav-text">ReactJS Installation and JSX Basics</span></a>
+<a href="#unit4" class="nav-item" data-unit="4"><span class="nav-num">04</span><span class="nav-text">JSX Expressions and React Elements</span></a>
+<a href="#unit5" class="nav-item" data-unit="5"><span class="nav-num">05</span><span class="nav-text">Components and Styling in React</span></a>
+<a href="#unit6" class="nav-item" data-unit="6"><span class="nav-num">06</span><span class="nav-text">React Hooks Basics</span></a>
+<a href="#unit7" class="nav-item" data-unit="7"><span class="nav-num">07</span><span class="nav-text">Advanced React Hooks</span></a>
+<a href="#unit8" class="nav-item" data-unit="8"><span class="nav-num">08</span><span class="nav-text">Event Handling and Component Lifecycle</span></a>
+<a href="#unit9" class="nav-item" data-unit="9"><span class="nav-num">09</span><span class="nav-text">Forms Handling in React</span></a>
+<a href="#unit10" class="nav-item" data-unit="10"><span class="nav-num">10</span><span class="nav-text">HTTP Methods and Routing</span></a>
+<a href="#unit11" class="nav-item" data-unit="11"><span class="nav-num">11</span><span class="nav-text">Introduction to Redux</span></a>
+<a href="#unit12" class="nav-item" data-unit="12"><span class="nav-num">12</span><span class="nav-text">Connecting Components with Redux</span></a>
+<a href="#unit13" class="nav-item" data-unit="13"><span class="nav-num">13</span><span class="nav-text">Debugging React Applications</span></a>
+<a href="#unit14" class="nav-item" data-unit="14"><span class="nav-num">14</span><span class="nav-text">Deployment and Progressive Web Apps</span></a>
+      </nav>
+      <div class="sidebar-stats">
+        <div class="stat-item"><span class="stat-num" id="totalQCount">0</span><span class="stat-label">Questions</span></div>
+        <div class="stat-item"><span class="stat-num">2</span><span class="stat-label">Papers</span></div>
+        <div class="stat-item"><span class="stat-num">14</span><span class="stat-label">Units</span></div>
+      </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search questions…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" title="Clear">✕</button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All Papers</button>
+<button class="chip" data-filter="p1">Must-prepare</button>
+<button class="chip" data-filter="p2">Likely</button>
+        </div>
+      </div>
+      <div class="papers-strip">
+        <span class="papers-strip-label">Original papers:</span>
+        
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <span>🔎</span><br>No questions match your search.
+      </div>
+      <section class="unit-section" id="unit1">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 1</div>
+          <h2 class="unit-title">JavaScript Fundamentals: JavaScript Fundamentals: ES6 Refresher: Classes, Arrow Functions, and Variables, Array Methods .map(), Destructuring, and Spread Operator, Understanding Modules in JavaScript</h2>
+          <span class="unit-count" id="count-unit1"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a class in ES6 JavaScript? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are arrow functions in ES6? How are they different from regular functions?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain `var`, `let` and `const` in JavaScript. What is the difference between them?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the `.map()` array method in JavaScript? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is destructuring in JavaScript? Explain object destructuring and array destructuring with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the spread operator (`...`) in JavaScript? Explain its uses with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are modules in JavaScript? Explain `import` and `export` with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is inheritance in ES6 classes? Explain `extends` and `super` with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How does `this` behave differently in arrow functions compared to regular functions? Why does it matter in React?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the difference between the spread operator and the rest operator in JavaScript?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit2">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 2</div>
+          <h2 class="unit-title">Introduction to React Framework: Introduction to React Framework: Introduction to Single Page Applications (SPAs) and Multi-Page Applications (MPAs), Exploring Real-World SPAs and React Web Apps</h2>
+          <span class="unit-count" id="count-unit2"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a Single Page Application (SPA)? Explain how it works.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Differentiate between Single Page Applications (SPAs) and Multi-Page Applications (MPAs).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is React? Explain its main features.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Why is React popular for building Single Page Applications?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Give real-world examples of SPAs and React web apps. Why did these companies choose React?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are the advantages and disadvantages of Single Page Applications?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a Multi-Page Application (MPA)? When is an MPA better than an SPA?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How does routing work in a React SPA? Why is a routing library needed?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between a library and a framework? Is React a library or a framework? Justify.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the role of JavaScript in a React SPA. What happens when a user first opens a React app?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit3">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 3</div>
+          <h2 class="unit-title">ReactJS Installation and JSX Basics: ReactJS Installation and JSX Basics: Installing React with Create React App, React Environment Setup and Folder Structure, Understanding JSX and its Syntax</h2>
+          <span class="unit-count" id="count-unit3"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is Create React App (CRA)? Explain the steps to install and create a React app with it.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What software must be installed before creating a React app? Explain Node.js and npm.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the folder structure of a React app created with Create React App.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is JSX? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What are the rules of JSX syntax? Explain the important ones.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How do you run and build a React app? Explain `npm start` and `npm run build`.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the role of `package.json` in a React project?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How is JSX different from HTML? Explain the main differences.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are the advantages of using Create React App? Are there alternatives?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the role of `src/index.js` and `src/App.js` in a React app.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit4">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 4</div>
+          <h2 class="unit-title">JSX Expressions and React Elements: JSX Expressions and React Elements: JSX Expressions and React.createElement() Method, Rendering Elements into the DOM with React</h2>
+          <span class="unit-count" id="count-unit4"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are JSX expressions? Explain how JavaScript expressions are embedded in JSX.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is `React.createElement()`? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Compare JSX and `React.createElement()`. Which is preferred and why?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How are React elements rendered into the DOM? Explain `ReactDOM.createRoot()` and `root.render()`.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is a React element? How is it different from a React component?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How do you use conditional rendering with JSX expressions? Explain with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you write attributes and event handlers as JSX expressions?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do you render a list of items in React using JSX and `.map()`?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What happens when a rendered React element needs to be updated? How does React handle re-rendering?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What are JSX fragments? Why are they needed?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit5">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 5</div>
+          <h2 class="unit-title">Components and Styling in React: Components and Styling in React: Creating Components in React: Class vs Function Components, React Virtual DOM and Props, Styling Components in React: Inline Styling and CSS Modules</h2>
+          <span class="unit-count" id="count-unit5"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a component in React? Explain class components and function components.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Differentiate between class components and function components in React.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the Virtual DOM in React? How does it work?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What are props in React? Explain how props are passed from parent to child with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is inline styling in React? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are CSS Modules in React? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Compare inline styling, CSS Modules and external CSS in React. When should each be used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the difference between props and state in React?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between the Real DOM and the Virtual DOM?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How do you create and use a reusable component in React? Explain with an example.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit6">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 6</div>
+          <h2 class="unit-title">React Hooks Basics: React Hooks Basics: Understanding React Hooks and their Basics</h2>
+          <span class="unit-count" id="count-unit6"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are React Hooks? Why were they introduced?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are the rules of Hooks in React? Explain each rule.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. List and briefly explain the commonly used built-in Hooks in React.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How do Hooks change the way state is managed compared to class components?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is a custom Hook in React? Explain with a simple example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are the advantages of using Hooks in React?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Why is the `use` prefix important for Hooks? What happens if a Hook is called inside a loop or condition?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do Hooks help in reusing logic between components? Compare with higher-order components (HOCs).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Can Hooks be used in class components? Explain.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the difference between `useState` and a normal JavaScript variable in a React component?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit7">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 7</div>
+          <h2 class="unit-title">Advanced React Hooks: Advanced React Hooks: Exploring useState Hook: Managing State in Functional Components, Managing Side Effects with useEffect Hook, Exploring useContext, useRef, useReducer Hooks</h2>
+          <span class="unit-count" id="count-unit7"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the `useState` Hook? Explain its syntax and working with a counter example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the `useEffect` Hook? Explain its syntax and common uses.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the dependency array in `useEffect`. What happens with no array, an empty array, and an array with values?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the `useContext` Hook? Explain how it avoids prop drilling.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the `useRef` Hook? Explain its two main uses with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the `useReducer` Hook? Explain its syntax with a counter example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. When should you use `useState` and when should you use `useReducer`? Compare the two.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the cleanup function in `useEffect`? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between `useRef` and `useState`? When should each be used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is prop drilling? How do `useContext` and `useReducer` together help in large apps?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit8">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 8</div>
+          <h2 class="unit-title">Event Handling and Component Lifecycle: Event Handling and Component Lifecycle: Event Handling in React Components, State Management in React: Creating and Handling State, Component Lifecycle in React: Mounting, Updating, and Unmounting</h2>
+          <span class="unit-count" id="count-unit8"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is event handling in React? How is React event handling different from HTML/DOM event handling?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain how to handle a click event in a functional component with a suitable example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is state in React? Explain creating and handling state using the useState hook with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the component lifecycle phases: Mounting, Updating, and Unmounting.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the useEffect hook and how it replaces lifecycle methods in functional components.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the difference between state and props? Explain with a comparison table and examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are synthetic events in React? Why does React use them?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do you pass arguments to an event handler in React? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain conditional rendering based on state and events with an example, such as a show/hide toggle.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is cleanup in useEffect? Why is it needed when a component unmounts?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit9">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 9</div>
+          <h2 class="unit-title">Forms Handling in React: Forms Handling in React: Working with Forms in React: Adding, Handling, and Submitting Forms, Controlled vs Uncontrolled Components in React Forms, Forms Validation in React: Error Handling and Displaying Errors</h2>
+          <span class="unit-count" id="count-unit9"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are forms in React? Explain how to add and handle a form in a React application.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are controlled components in React? Explain with a suitable example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are uncontrolled components in React? Explain with an example using useRef.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Differentiate between controlled and uncontrolled components in React.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do you handle form submission in React? Explain the role of preventDefault().</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain form validation in React. How are errors handled and displayed?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you handle multiple input fields in a React form with a single state object and a single change handler?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the difference between onChange and onSubmit in React forms?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How do you handle checkboxes, radio buttons, and select dropdowns in React forms?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How do you display error messages in a form and disable the submit button until the form is valid?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit10">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 10</div>
+          <h2 class="unit-title">HTTP Methods and Routing: HTTP Methods and Routing: Introduction to HTTP Methods in React: Fetch() and Axios, Setting up Routing in React Applications, Navigating Between Pages and Passing Data via Query Params</h2>
+          <span class="unit-count" id="count-unit10"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are HTTP methods? Explain GET, POST, PUT, and DELETE with their uses.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the fetch() API? Explain how to fetch data from an API in React using fetch() and useEffect with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is Axios? How is Axios different from fetch()? Give a comparison table.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is React Router? Explain how to set up routing in a React application.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do you navigate between pages in React? Explain Link and useNavigate with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How do you pass data between pages in React Router using URL parameters and query params? Explain useParams and useSearchParams.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you handle loading and error states while fetching data in React?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain how to send data to an API with a POST request in React, using fetch() and Axios.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between BrowserRouter and HashRouter in React Router?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What are nested routes and a 404 (No Match) route in React Router? Explain with an example.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit11">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 11</div>
+          <h2 class="unit-title">Introduction to Redux: Introduction to Redux: Understanding State Management with Redux, Basics of Redux: Store, Reducer, and Actions</h2>
+          <span class="unit-count" id="count-unit11"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is Redux? Why do we need state management with Redux when React already has useState?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the three core principles of Redux.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is a Store in Redux? Explain how to create a store with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is an Action in Redux? Explain action types and action creators with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is a Reducer in Redux? Explain with an example and the rules a reducer must follow.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain the complete Redux data flow: Action → Reducer → Store → View.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the difference between Redux, React Context API, and useState? When should you use each?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is Redux Toolkit? Why is it preferred over plain Redux?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is combineReducers in Redux? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is immutability in Redux? Why must reducers never mutate the state directly?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit12">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 12</div>
+          <h2 class="unit-title">Connecting Components with Redux: Connecting Components with Redux: Connecting Components with Redux: mapStateToProps and mapDispatchToProps, Dispatching Actions and Updating State in Redux</h2>
+          <span class="unit-count" id="count-unit12"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the connect() function in React-Redux? Explain mapStateToProps with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain mapDispatchToProps in React-Redux with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How do you dispatch actions and update state in Redux? Explain with a complete counter example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the useSelector and useDispatch hooks in React-Redux with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the Provider component in React-Redux? Why is it needed?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Differentiate between mapStateToProps / mapDispatchToProps (connect) and useSelector / useDispatch (hooks).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you connect a component that only dispatches actions and does not need to read any state?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How does a component re-render when the Redux store changes? Explain the subscription mechanism.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between local component state and Redux global state? When should you use each?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain a complete example of connecting a component with Redux: a simple Todo list using connect().</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit13">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 13</div>
+          <h2 class="unit-title">Debugging React Applications: Debugging React Applications: Starting Point for Redux in React Applications, Debugging React Applications: Best Practices and Tools</h2>
+          <span class="unit-count" id="count-unit13"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you start / set up Redux in a React application? Explain the steps from installation to first working example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is Redux DevTools? How does it help in debugging a React-Redux application?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain common errors in React applications and how to debug them.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What are React Developer Tools? Explain the Components tab and the Profiler tab.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the best practices for debugging React applications.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are Error Boundaries in React? How do they help in debugging and handling errors?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you debug state and props problems in React?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain console.log vs debugger vs breakpoints for debugging React code.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How do you handle API and async errors in React and Redux?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is StrictMode in React? How does it help catch bugs? What are common warnings it reveals?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit14">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 14</div>
+          <h2 class="unit-title">Deployment and Progressive Web Apps: Deployment and Progressive Web Apps: Building React Applications for Deployment, Best Practices for Deployment Processes</h2>
+          <span class="unit-count" id="count-unit14"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is meant by building a React application for deployment? Explain the npm run build process.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the steps to deploy a React application to a hosting service.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are the best practices for deployment of a React application?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is a Progressive Web App (PWA)? Explain its main features.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is a service worker? How does it enable offline support in a Progressive Web App?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is a web app manifest? Explain its important fields with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the difference between a normal web application and a Progressive Web App (PWA)?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do you make a React application installable and add it to the home screen?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is code splitting and lazy loading in React? Why do they help deployment performance?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain caching strategies in a PWA and give a deployment checklist to follow before going live.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>DECAP511 — Web Development Using ReactJS · Question Bank · 14 Units</p>
+    <p class="footer-note">Syllabus-based predicted questions — no past paper exists for this code.</p>
+  </div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECAP510 – Front End Web Developer | Question Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .site-header::after { content: 'DECAP510'; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="back-link"><span class="back-arrow">←</span> Back to Portal</a>
+      <div class="header-badge">DECAP510</div>
+      <h1 class="site-title">Front End Web Developer<br>Question Bank</h1>
+      <p class="site-subtitle">Syllabus-based predicted questions — no past paper exists for this code</p>
+      <div class="paper-legend">
+        <span class="legend-label">Papers:</span>
+        <span class="tag tag-p1">Must-prepare</span>
+        <span class="tag tag-p2">Likely</span>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-bar">
+    <button class="mobile-bar-btn" id="mobileMenuBtn" aria-label="Open units menu" aria-expanded="false">☰</button>
+    <span class="mobile-bar-title">DECAP510 · Front End Web Developer</span>
+    <button class="mobile-bar-btn" id="mobileSearchBtn" aria-label="Search questions">🔍</button>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header"><span class="sidebar-icon">📚</span><span>Units</span><button class="nav-toggle" id="navToggle" aria-label="Close units menu">✕</button></div>
+      <div class="sidebar-body" id="sidebarBody">
+      <nav class="unit-nav" id="unitNav">
+        <a href="#unit1" class="nav-item active" data-unit="1"><span class="nav-num">01</span><span class="nav-text">Introduction to Web Development</span></a>
+<a href="#unit2" class="nav-item" data-unit="2"><span class="nav-num">02</span><span class="nav-text">HTML and CSS Essentials</span></a>
+<a href="#unit3" class="nav-item" data-unit="3"><span class="nav-num">03</span><span class="nav-text">Intermediate CSS and JavaScript</span></a>
+<a href="#unit4" class="nav-item" data-unit="4"><span class="nav-num">04</span><span class="nav-text">JavaScript Functions and Events</span></a>
+<a href="#unit5" class="nav-item" data-unit="5"><span class="nav-num">05</span><span class="nav-text">JavaScript Advanced Concepts</span></a>
+<a href="#unit6" class="nav-item" data-unit="6"><span class="nav-num">06</span><span class="nav-text">Introduction to Web Forms and Validation</span></a>
+<a href="#unit7" class="nav-item" data-unit="7"><span class="nav-num">07</span><span class="nav-text">Document Object Model (DOM) Manipulation</span></a>
+<a href="#unit8" class="nav-item" data-unit="8"><span class="nav-num">08</span><span class="nav-text">Introduction to jQuery</span></a>
+<a href="#unit9" class="nav-item" data-unit="9"><span class="nav-num">09</span><span class="nav-text">More jQuery and JSON</span></a>
+<a href="#unit10" class="nav-item" data-unit="10"><span class="nav-num">10</span><span class="nav-text">Bootstrap Basics</span></a>
+<a href="#unit11" class="nav-item" data-unit="11"><span class="nav-num">11</span><span class="nav-text">Working with Bootstrap Components</span></a>
+<a href="#unit12" class="nav-item" data-unit="12"><span class="nav-num">12</span><span class="nav-text">Advanced Bootstrap Features</span></a>
+<a href="#unit13" class="nav-item" data-unit="13"><span class="nav-num">13</span><span class="nav-text">Introduction to Angular</span></a>
+<a href="#unit14" class="nav-item" data-unit="14"><span class="nav-num">14</span><span class="nav-text">Angular Forms and HTTP Requests</span></a>
+      </nav>
+      <div class="sidebar-stats">
+        <div class="stat-item"><span class="stat-num" id="totalQCount">0</span><span class="stat-label">Questions</span></div>
+        <div class="stat-item"><span class="stat-num">2</span><span class="stat-label">Papers</span></div>
+        <div class="stat-item"><span class="stat-num">14</span><span class="stat-label">Units</span></div>
+      </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search questions…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" title="Clear">✕</button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All Papers</button>
+<button class="chip" data-filter="p1">Must-prepare</button>
+<button class="chip" data-filter="p2">Likely</button>
+        </div>
+      </div>
+      <div class="papers-strip">
+        <span class="papers-strip-label">Original papers:</span>
+        
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <span>🔎</span><br>No questions match your search.
+      </div>
+      <section class="unit-section" id="unit1">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 1</div>
+          <h2 class="unit-title">Introduction to Web Development: Introduction to Web Development: Basics of HTML, Introduction to CSS, Fundamentals of JavaScript</h2>
+          <span class="unit-count" id="count-unit1"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is web development? Explain front-end, back-end and full-stack development.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is HTML? Explain its basic structure with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is CSS? Explain its purpose and the three ways of adding CSS to a web page.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is JavaScript? Explain its role in web development.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Differentiate between HTML, CSS and JavaScript.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How does a website work? Explain the request-response process between a browser and a server.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a web browser and a web server? Give examples of each.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the difference between an HTML tag, an element and an attribute?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between a static website and a dynamic website?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What tools are needed to start web development? Write the steps to create your first web page.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit2">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 2</div>
+          <h2 class="unit-title">HTML and CSS Essentials: HTML and CSS Essentials: HTML Structure and Tags, Styling with CSS: Selectors and Properties, CSS Box Model: Border, Padding, Margin</h2>
+          <span class="unit-count" id="count-unit2"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain the structure of an HTML document with all its main parts.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the commonly used HTML tags with examples — headings, paragraphs, links, images, lists and tables.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are CSS selectors? Explain the main types of selectors with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain important CSS properties with examples — colour, font, background, text and border.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the CSS Box Model? Explain content, padding, border and margin with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Differentiate between class and id selectors in CSS.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is semantic HTML? Explain with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the three ways of linking CSS to HTML and compare them.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the difference between margin and padding in CSS?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How are lists and tables created in HTML? Give examples.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit3">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 3</div>
+          <h2 class="unit-title">Intermediate CSS and JavaScript: Intermediate CSS and JavaScript: Advanced CSS Techniques, JavaScript Basics: Variables, Operators, and Data Types, DOM Manipulation with JavaScript</h2>
+          <span class="unit-count" id="count-unit3"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is Flexbox in CSS? Explain its main properties with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is CSS Grid? Explain its main properties with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain CSS positioning — static, relative, absolute, fixed and sticky.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What are variables in JavaScript? Explain var, let and const with differences.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the operators in JavaScript with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are the data types in JavaScript? Explain primitive and non-primitive types.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is DOM manipulation in JavaScript? Give basic examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are pseudo-classes and pseudo-elements in CSS? Give examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are CSS transitions and media queries? Explain with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is type conversion in JavaScript? Explain with examples.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit4">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 4</div>
+          <h2 class="unit-title">JavaScript Functions and Events: JavaScript Functions and Events: Working with Functions in JavaScript, Handling Events in JavaScript, JavaScript Timing Events: setTimeout and setInterval</h2>
+          <span class="unit-count" id="count-unit4"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a function in JavaScript? Explain with syntax and example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain function expressions and arrow functions in JavaScript. How are they different from function declarations?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are events in JavaScript? List the common types of events.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the three ways of handling events in JavaScript with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is setTimeout in JavaScript? Explain with syntax and example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is setInterval in JavaScript? Explain with syntax and example, and differentiate it from setTimeout.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a callback function in JavaScript? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the event object in JavaScript? Explain preventDefault and stopPropagation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How can you create a digital clock using setInterval? Write the code and explain it.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is variable scope in JavaScript? Explain local and global scope.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit5">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 5</div>
+          <h2 class="unit-title">JavaScript Advanced Concepts: JavaScript Advanced Concepts: Error Handling in JavaScript, Recursive Functions in JavaScript</h2>
+          <span class="unit-count" id="count-unit5"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is error handling in JavaScript? Explain try, catch, finally and throw.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the types of errors in JavaScript with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is a recursive function? Explain with the factorial example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Differentiate between recursion and iteration.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do you handle errors inside a function? Explain with a custom error example using throw.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Write a recursive function to find the sum of numbers from 1 to n (or the Fibonacci series) and explain how it works.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the call stack in JavaScript? What is a stack overflow in recursion?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the Error object in JavaScript? Explain its name, message and stack properties.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. When should recursion be used? Give examples where recursion is the best choice.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What happens if a recursive function has no base case? Explain with an example.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit6">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 6</div>
+          <h2 class="unit-title">Introduction to Web Forms and Validation: Introduction to Web Forms and Validation: Creating Web Forms, Validating User Input with JavaScript</h2>
+          <span class="unit-count" id="count-unit6"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a web form? Explain the form tag, action and method attributes.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the form elements in HTML — input types, textarea, select, checkbox, radio button and submit button.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is form validation? Why is it needed? Explain client-side and server-side validation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How do you validate a form using JavaScript? Write an example that checks for an empty name field.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do you validate an email address and a password using JavaScript and regular expressions?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is HTML5 built-in form validation? Explain the required, pattern, minlength, maxlength, min, max and type attributes.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Differentiate between the GET and POST methods in HTML forms.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do you validate a number range and a text length using JavaScript?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the onsubmit event? How is returning false used to stop a form from submitting?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How are validation error messages shown to the user? Explain with an example.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit7">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 7</div>
+          <h2 class="unit-title">Document Object Model (DOM) Manipulation: Document Object Model (DOM) Manipulation: Understanding the DOM, Manipulating the DOM with JavaScript</h2>
+          <span class="unit-count" id="count-unit7"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the Document Object Model (DOM)? Explain its tree structure.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are the types of nodes in the DOM? Explain each.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the methods for selecting elements in the DOM with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How do you change the content of an element? Explain innerHTML, textContent and innerText.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do you change the style and attributes of an element using JavaScript?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How do you create, add and remove elements in the DOM using JavaScript?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you traverse the DOM? Explain parent, children and sibling properties.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Differentiate between innerHTML and textContent.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How is event handling done through the DOM? Write an example using addEventListener.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the difference between the document object and the window object in JavaScript?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit8">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 8</div>
+          <h2 class="unit-title">Introduction to jQuery: Introduction to jQuery: Basics of jQuery, jQuery Event Handling</h2>
+          <span class="unit-count" id="count-unit8"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is jQuery? Explain its features and advantages.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do you include jQuery in a web page? Explain the `$(document).ready()` function.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are jQuery selectors? Explain the different types of selectors with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain jQuery hide, show, toggle, fade and slide effects with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is event handling in jQuery? Explain common mouse and keyboard events with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Differentiate between JavaScript and jQuery.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is jQuery chaining? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain `$(this)` and the event object in jQuery.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the jQuery `animate()` method with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is event delegation in jQuery? How is `event.preventDefault()` used?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit9">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 9</div>
+          <h2 class="unit-title">More jQuery and JSON: More jQuery and JSON: jQuery DOM Manipulation, Introduction to JSON</h2>
+          <span class="unit-count" id="count-unit9"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain jQuery DOM manipulation methods — `text()`, `html()`, `val()` and `attr()` — with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do you add and remove elements using jQuery? Explain `append()`, `prepend()`, `before()`, `after()`, `remove()` and `empty()`.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain jQuery CSS manipulation — `css()`, `addClass()`, `removeClass()` and `toggleClass()` — with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is jQuery traversing? Explain `parent()`, `children()`, `siblings()`, `find()` and `next()` with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is JSON? Explain its syntax and rules.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain `JSON.parse()` and `JSON.stringify()` with examples. How is JSON used with jQuery?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain jQuery dimension methods — `width()`, `height()`, `innerWidth()`, `outerWidth()` — with a diagram-like explanation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain JSON data types and nested objects and arrays with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How do you access and display JSON data in a web page using jQuery? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Differentiate between JSON and a JavaScript object.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit10">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 10</div>
+          <h2 class="unit-title">Bootstrap Basics: Bootstrap Basics: Introduction to Bootstrap Framework, Setting up Bootstrap in your Project</h2>
+          <span class="unit-count" id="count-unit10"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is Bootstrap? Explain its features and advantages.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the different ways to set up Bootstrap in a project.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is a Bootstrap container? Differentiate between `.container` and `.container-fluid`.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What are breakpoints in Bootstrap? Explain the mobile-first approach.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the file structure of Bootstrap? Which files must be included in a page?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Differentiate between Bootstrap and plain CSS.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are the advantages and disadvantages of using Bootstrap?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the viewport meta tag? Why is it essential in Bootstrap?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is new in Bootstrap 5 compared to Bootstrap 4?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Write the steps to create your first Bootstrap web page using a local download.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit11">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 11</div>
+          <h2 class="unit-title">Working with Bootstrap Components: Working with Bootstrap Components: Bootstrap Grid System, Styling with Bootstrap, Typography, Buttons, Forms</h2>
+          <span class="unit-count" id="count-unit11"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain the Bootstrap grid system. What is the 12-column layout?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain responsive grid classes — `col-sm`, `col-md`, `col-lg` — with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain Bootstrap typography — headings, display headings, lead text and text utilities.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain Bootstrap buttons — classes, sizes, outline buttons and states.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain Bootstrap forms — `form-control`, labels, form layout and validation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is styling with Bootstrap? Explain colour, background, spacing and display utilities.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain grid offset, ordering and nesting in Bootstrap.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain Bootstrap form controls — select, checkbox, radio, switch and floating labels.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are button groups and dropdown buttons in Bootstrap?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain Bootstrap tables and images — table classes and responsive images.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit12">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 12</div>
+          <h2 class="unit-title">Advanced Bootstrap Features: Advanced Bootstrap Features: Bootstrap Image Gallery, Bootstrap Navigation Components</h2>
+          <span class="unit-count" id="count-unit12"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you create an image gallery in Bootstrap? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the Bootstrap carousel (slideshow) with a complete example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the Bootstrap navbar — its structure, brand, links and responsive collapse.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain Bootstrap navs, tabs and pills with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain dropdowns in Bootstrap navigation. How do you add a dropdown menu to a navbar?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain how to build a complete responsive image gallery with a modal (lightbox) in Bootstrap.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How are Bootstrap cards used in an image gallery?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain navbar positioning — `fixed-top`, `sticky-top` — and Scrollspy in Bootstrap.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Differentiate between breadcrumb and pagination in Bootstrap.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the Bootstrap accordion and collapse components.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit13">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 13</div>
+          <h2 class="unit-title">Introduction to Angular: Introduction to Angular: Overview of Angular Framework, Setting up Angular Development Environment</h2>
+          <span class="unit-count" id="count-unit13"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is Angular? Explain its features and advantages.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Differentiate between Angular and AngularJS.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the architecture of Angular — components, modules, services and directives.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How do you set up the Angular development environment? Explain the steps.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How do you create your first Angular application? Explain the project structure.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is a component in Angular? Explain how to create one with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain important Angular CLI commands with their uses.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain data binding in Angular — interpolation, property binding, event binding and two-way binding.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are directives in Angular? Explain `*ngIf`, `*ngFor`, `ngClass` and `ngStyle` with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is a module in Angular? Explain AppModule and its parts.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit14">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 14</div>
+          <h2 class="unit-title">Angular Forms and HTTP Requests: Angular Forms and HTTP Requests: Building Forms in Angular, Handling HTTP Requests in Angular</h2>
+          <span class="unit-count" id="count-unit14"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are template-driven forms in Angular? Explain with an example using `ngModel`.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are reactive forms in Angular? Explain `FormGroup`, `FormControl` and `FormBuilder` with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Differentiate between template-driven forms and reactive forms in Angular.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain form validation in Angular — built-in validators and displaying error messages.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is HttpClient in Angular? How do you set it up and make a GET request?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain POST, PUT and DELETE requests in Angular with examples. How are Observables and `subscribe()` used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. How do you fetch JSON data from an API and display it in a table using HttpClient and `*ngFor`?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain `FormControl`, `FormGroup` and `FormBuilder` in Angular reactive forms.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How do you submit a form and reset it in Angular? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What are HTTP headers and interceptors in Angular? Explain with a simple example.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>DECAP510 — Front End Web Developer · Question Bank · 14 Units</p>
+    <p class="footer-note">Syllabus-based predicted questions — no past paper exists for this code.</p>
+  </div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECAP515 – Fundamentals of Machine Learning | Question Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .site-header::after { content: 'DECAP515'; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="back-link"><span class="back-arrow">←</span> Back to Portal</a>
+      <div class="header-badge">DECAP515</div>
+      <h1 class="site-title">Fundamentals of Machine Learning<br>Question Bank</h1>
+      <p class="site-subtitle">Syllabus-based predicted questions — no past paper exists for this code · 9 questions from the LPU-assigned ebook</p>
+      <div class="paper-legend">
+        <span class="legend-label">Papers:</span>
+        <span class="tag tag-p1">Must-prepare</span>
+        <span class="tag tag-p2">Likely</span>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-bar">
+    <button class="mobile-bar-btn" id="mobileMenuBtn" aria-label="Open units menu" aria-expanded="false">☰</button>
+    <span class="mobile-bar-title">DECAP515 · Fundamentals of Machine Learning</span>
+    <button class="mobile-bar-btn" id="mobileSearchBtn" aria-label="Search questions">🔍</button>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header"><span class="sidebar-icon">📚</span><span>Units</span><button class="nav-toggle" id="navToggle" aria-label="Close units menu">✕</button></div>
+      <div class="sidebar-body" id="sidebarBody">
+      <nav class="unit-nav" id="unitNav">
+        <a href="#unit1" class="nav-item active" data-unit="1"><span class="nav-num">01</span><span class="nav-text">Introduction to Machine Learning</span></a>
+<a href="#unit2" class="nav-item" data-unit="2"><span class="nav-num">02</span><span class="nav-text">Neural Networks</span></a>
+<a href="#unit3" class="nav-item" data-unit="3"><span class="nav-num">03</span><span class="nav-text">Basics of Model Learning</span></a>
+<a href="#unit4" class="nav-item" data-unit="4"><span class="nav-num">04</span><span class="nav-text">Linear Algebra</span></a>
+<a href="#unit5" class="nav-item" data-unit="5"><span class="nav-num">05</span><span class="nav-text">Multivariate Calculus</span></a>
+<a href="#unit6" class="nav-item" data-unit="6"><span class="nav-num">06</span><span class="nav-text">Dimensionality Reduction</span></a>
+<a href="#unit7" class="nav-item" data-unit="7"><span class="nav-num">07</span><span class="nav-text">Dimensionality Reduction — Linear Discriminant Analysis and Kernel PCA</span></a>
+<a href="#unit8" class="nav-item" data-unit="8"><span class="nav-num">08</span><span class="nav-text">Fuzzy Logic</span></a>
+<a href="#unit9" class="nav-item" data-unit="9"><span class="nav-num">09</span><span class="nav-text">Unsupervised Learning</span></a>
+<a href="#unit10" class="nav-item" data-unit="10"><span class="nav-num">10</span><span class="nav-text">Swarm Optimization Techniques</span></a>
+<a href="#unit11" class="nav-item" data-unit="11"><span class="nav-num">11</span><span class="nav-text">Convolutional Neural Networks</span></a>
+<a href="#unit12" class="nav-item" data-unit="12"><span class="nav-num">12</span><span class="nav-text">Introduction to Reinforcement Learning</span></a>
+<a href="#unit13" class="nav-item" data-unit="13"><span class="nav-num">13</span><span class="nav-text">Introduction to Deep Q Learning</span></a>
+<a href="#unit14" class="nav-item" data-unit="14"><span class="nav-num">14</span><span class="nav-text">Making Comparisons and Basic Calculation — Word Vectors, Attention and the Transformer</span></a>
+      </nav>
+      <div class="sidebar-stats">
+        <div class="stat-item"><span class="stat-num" id="totalQCount">0</span><span class="stat-label">Questions</span></div>
+        <div class="stat-item"><span class="stat-num">2</span><span class="stat-label">Papers</span></div>
+        <div class="stat-item"><span class="stat-num">14</span><span class="stat-label">Units</span></div>
+      </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search questions…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" title="Clear">✕</button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All Papers</button>
+<button class="chip" data-filter="p1">Must-prepare</button>
+<button class="chip" data-filter="p2">Likely</button>
+        </div>
+      </div>
+      <div class="papers-strip">
+        <span class="papers-strip-label">Original papers:</span>
+        
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <span>🔎</span><br>No questions match your search.
+      </div>
+      <section class="unit-section" id="unit1">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 1</div>
+          <h2 class="unit-title">Introduction to Machine Learning: Intro to ML; logistic regression + interpretation; multilayer perceptron (concepts, math model, deep learning, document analysis example, interpretation, transfer learning, model selection)</h2>
+          <span class="unit-count" id="count-unit1"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is machine learning? Explain its meaning with a real-life example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain logistic regression. How does it work as a classification model?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How do you interpret the output of a logistic regression model? What does a predicted probability of 0.8 mean?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Why do we need multilayer perceptrons? Explain the concept of an MLP and how it overcomes the limits of a single-layer perceptron.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Describe the mathematical model of a multilayer perceptron with a diagram.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is deep learning? How is it related to multilayer perceptrons?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Explain the concept of a perceptron and how it functions within an artificial neural network.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the document analysis example of a multilayer perceptron. How does it classify documents?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. How do you interpret a trained multilayer perceptron? What can its hidden layers tell us?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is transfer learning? Explain with an example how a pre-trained model is reused for a new task.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>11. What is model selection? Explain the steps involved in selecting the best model for a problem.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q12</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>12. What is binary classification and multi-class classification? Give examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q13</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>13. Discuss the importance of hyperparameter tuning in neural networks. Explain different methods and strategies for finding optimal hyperparameter configurations.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit2">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 2</div>
+          <h2 class="unit-title">Neural Networks: Neural networks; CNN (hierarchical structure of images, convolution filters, math model, how model learns, hierarchical features, CNN on real images, applications, transfer learning, intro to PyTorch)</h2>
+          <span class="unit-count" id="count-unit2"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain the hierarchical structure of images. Why are images understood better in a hierarchy of features?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is a convolution filter? Explain how it extracts features from an image with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is a convolutional neural network (CNN)? Describe its architecture.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the mathematical model of a CNN. How is the convolution operation computed?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. How does a CNN learn? Explain the training process step by step.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are the advantages of hierarchical features in a CNN?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Explain how a CNN works on real images. What happens at each layer from input to output?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. List and explain any four applications of CNNs in use and practice.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is transfer learning in deep learning? How does it help when training data is limited?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is PyTorch? How is it used to build a neural network?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>11. Differentiate biological neuron and artificial neuron.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit3">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 3</div>
+          <h2 class="unit-title">Basics of Model Learning: Basics of model learning; evaluation of networks; how we learn our network; handling big data; early stopping; model learning with PyTorch</h2>
+          <span class="unit-count" id="count-unit3"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is meant by learning in machine learning? Define it in your own words.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do you evaluate a neural network? Explain accuracy, loss and any two other evaluation measures.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain how a neural network learns. Describe the role of forward propagation and backpropagation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is early stopping? How does it prevent overfitting?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain the challenges of handling big data while training a model.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is PyTorch? Explain the steps of training a model in PyTorch.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is overfitting? How is it different from underfitting?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the steps of model learning from data preparation to final evaluation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is a loss function? Why is it important in model learning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. How does batch size affect model learning when handling big data?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>11. Describe the concept of regularization in neural networks. Discuss common regularization techniques used to prevent overfitting and improve model generalization.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q12</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>12. Explain the role of cross-validation in the performance analysis of regression models. How can cross-validation help in assessing a model&#x27;s ability to generalize to new, unseen data?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q13</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>13. Explain the bias-variance tradeoff. How does it relate to overfitting and underfitting?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit4">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 4</div>
+          <h2 class="unit-title">Linear Algebra: Linear algebra (vectors, modulus, inner/cosine/dot product, projection, changing basis, matrices, simultaneous equations, matrix transformation, determinants/inverses, orthogonal matrices, eigenvalues/eigenvectors)</h2>
+          <span class="unit-count" id="count-unit4"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a vector? Explain vector addition and scalar multiplication with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is the modulus of a vector? Find the modulus of the vector (3, 4).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the dot (inner) product of two vectors? Find the dot product of (2, 3) and (4, 1).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is cosine similarity? Find the cosine similarity between (1, 0) and (0, 1) and interpret the result.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain vector projection with an example. What is the projection of (3, 4) onto (1, 0)?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are eigenvalues and eigenvectors? What is an orthogonal matrix? Find the eigenvalues of the matrix [[2, 0], [0, 3]].</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Explain the different types of matrix transformations (rotation, scaling, reflection and shear) with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is meant by changing the basis of a vector? Explain how a matrix changes basis with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. Explain how to solve a system of simultaneous equations using matrices, with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the determinant of a matrix? Find the determinant and the inverse of [[2, 3], [1, 4]].</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit5">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 5</div>
+          <h2 class="unit-title">Multivariate Calculus: Multivariate calculus (derivative, product/chain rule, Jacobian, Hessian, multivariate chain rule, approximate functions, power series, linearization, multivariate Taylor)</h2>
+          <span class="unit-count" id="count-unit5"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is a derivative? Explain its meaning with a geometrical interpretation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Find the derivative of f(x) = x² at x = 3 and explain what the result means.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the product rule of differentiation with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain the chain rule of differentiation with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the Jacobian matrix? Find the Jacobian of f(x, y) = (x²y, xy²) at the point (1, 2).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the Hessian matrix? What does it tell us about a function?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is meant by &quot;differentiate with respect to anything&quot;? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the multivariate chain rule with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is linearization? How is a function linearized around a point?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the multivariate Taylor series? Write its form up to second order and explain each term.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit6">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 6</div>
+          <h2 class="unit-title">Dimensionality Reduction: Dimensionality reduction (statistics of dataset, orthogonal projections, PCA objective, coordinates of projected data, steps of PCA, LDA, kernel PCA)</h2>
+          <span class="unit-count" id="count-unit6"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is dimensionality reduction? Why do we need it?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the statistics of a dataset used in dimensionality reduction: mean, variance and covariance.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the objective of principal component analysis (PCA)? Explain it in your own words.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain orthogonal projections. How are they used to reduce dimensions?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Describe the steps of PCA in order, with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. How do you find the coordinates of the projected data after applying PCA?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the covariance matrix? Find the eigenvalues of the covariance matrix [[5, 2], [2, 5]] and state how much variance the first principal component captures.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is linear discriminant analysis (LDA)? How is it different from PCA?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is kernel PCA? When is it used instead of ordinary PCA?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What are the limitations of PCA?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit7">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 7</div>
+          <h2 class="unit-title">Dimensionality Reduction — Linear Discriminant Analysis and Kernel PCA: Dimensionality reduction — SAME content as Unit 6 in the guide (duplicate)</h2>
+          <span class="unit-count" id="count-unit7"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is linear discriminant analysis (LDA)? Explain its objective and how it differs from PCA.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the steps of LDA for reducing dimensions in a classification problem.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is kernel PCA? Explain how the kernel trick makes PCA work on non-linear data.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Compare PCA, LDA and kernel PCA. When would you choose each one?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain how LDA maximizes the separation between classes while minimizing the spread within a class.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are the applications of dimensionality reduction in real machine learning problems?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. How does kernel PCA handle data that cannot be separated by a straight line? Explain with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is the role of the covariance matrix and the scatter matrices in LDA?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. Explain the difference between feature selection and feature extraction (dimensionality reduction).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What are the limitations of LDA? In which situations does it perform poorly?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit8">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 8</div>
+          <h2 class="unit-title">Fuzzy Logic: Fuzzy logic (definitions, set-theoretic fuzzy operations, fuzzy sets/relations/rules/reasoning, fuzzy inference system, fuzzification/defuzzification, fuzzy expert system)</h2>
+          <span class="unit-count" id="count-unit8"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is fuzzy logic? How is it different from classical (Boolean) logic?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the basic terminology of fuzzy logic: fuzzy set, membership function and linguistic variable.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are fuzzy sets? Explain the operations on fuzzy sets (union, intersection, complement) with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Explain set-theoretic fuzzy operations with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is a fuzzy relation? How is it different from a crisp relation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is a fuzzy inference system? Describe its main components.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What are fuzzy rules? Explain fuzzy reasoning with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is fuzzification? A triangular membership function for &quot;hot&quot; is defined by (20, 30, 40). Find the membership value of 35°C and explain the result.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is defuzzification? Explain the centroid method of defuzzification.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is a fuzzy-based expert system? Explain its working with an example.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit9">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 9</div>
+          <h2 class="unit-title">Unsupervised Learning: Unsupervised learning (k-means clustering, EM algorithm)</h2>
+          <span class="unit-count" id="count-unit9"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is unsupervised learning? How is it different from supervised learning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is clustering? Explain the k-means clustering algorithm step by step.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Apply one iteration of k-means to the points (1, 1), (1, 2), (4, 4), (5, 4) with initial centroids (1, 1) and (5, 4). Give the new centroids.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the EM (expectation-maximization) algorithm? Explain its two steps.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain how the EM algorithm is used for clustering with Gaussian mixture models.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are the advantages and limitations of k-means clustering?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. How do you choose the value of k in k-means clustering? Explain the elbow method.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Compare k-means clustering and the EM algorithm.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What happens if the initial centroids in k-means are chosen badly? How can this problem be reduced?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Give two real-life applications of unsupervised learning and explain how clustering is used in each.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>11. Explain the computation of various distance metrics.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q12</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>12. How do you evaluate the quality of the clusters formed by k-means? Explain the silhouette score and the Davies–Bouldin index.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit10">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 10</div>
+          <h2 class="unit-title">Swarm Optimization Techniques: Swarm optimization (swarm intelligence, ant colony optimization, bees, cuckoo search, Firefly, Crow Search, Hybrid Wolf-Bat, Whale Search, grasshopper optimization)</h2>
+          <span class="unit-count" id="count-unit10"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is swarm intelligence? Explain the idea behind it with an example from nature.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What is ant colony optimization (ACO)? Explain how ants find the shortest path.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Explain the bee colony approach to swarm optimization. How do bees search for food sources?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is the Firefly Algorithm? Explain how fireflies attract each other to find the best solution.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is cuckoo search? Explain its working and its key parameters.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the Whale Search Algorithm? Explain the bubble-net hunting behaviour it is based on.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is the Crow Search Algorithm? Explain how crows hide and steal food, and how this becomes an optimization method.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is the Hybrid Wolf-Bat Algorithm? How does it combine wolf and bat behaviours?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is grasshopper optimization? Explain its working in brief.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Compare any two swarm optimization techniques. What are the common advantages of swarm-based methods over traditional optimization?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit11">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 11</div>
+          <h2 class="unit-title">Convolutional Neural Networks: CNNs (1D/2D convolution breakdown, convolutional layer components, activation functions, pooling + fully connected layers, training, transfer learning + fine-tuning, CNN with PyTorch)</h2>
+          <span class="unit-count" id="count-unit11"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain the convolution operation in 1D and in 2D. How are they different?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are the core components of a convolutional layer? Explain filters, stride and padding.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is an activation function? Explain ReLU, sigmoid and tanh with their uses in a CNN.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is a pooling layer? Explain max pooling and average pooling with an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is a fully connected layer? What is its role at the end of a CNN?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain the training process of a CNN step by step.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. How does transfer learning work in a CNN? What is fine-tuning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is PyTorch? Explain the steps to build and train a CNN in PyTorch.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What is the difference between a CNN and a fully connected neural network for image data?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Explain any two applications of CNNs in image recognition with examples.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit12">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 12</div>
+          <h2 class="unit-title">Introduction to Reinforcement Learning: Intro to reinforcement learning (problem setup, example in practice, RL with PyTorch, non-myopic policy, Q-learning, extensions, limitations)</h2>
+          <span class="unit-count" id="count-unit12"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is reinforcement learning? How is it different from supervised and unsupervised learning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the reinforcement learning problem setup: agent, environment, state, action and reward.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is Q-learning? Explain the Q-table and the Q-learning update rule.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. Apply one Q-learning update: Q(s, a) = 0.5, reward = 10, discount factor = 0.9, learning rate = 0.1, maximum Q(s′, a′) = 2. Find the new value of Q(s, a).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is a non-myopic policy? How is it different from a greedy (myopic) policy?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are the limitations of Q-learning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Explain an example of reinforcement learning in practice (for example, a game or a robot).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is reinforcement learning with PyTorch? Explain the steps to implement a simple RL agent.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. Explain the extensions of Q-learning. Describe any two briefly.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is the exploration-exploitation trade-off in reinforcement learning? Explain epsilon-greedy action selection.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit13">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 13</div>
+          <h2 class="unit-title">Introduction to Deep Q Learning: Intro to Deep Q Learning (DQL based on images, connecting DQL with conventional Q-learning)</h2>
+          <span class="unit-count" id="count-unit13"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is Deep Q Learning (DQL)? Why do we need deep learning in Q-learning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How does Deep Q Learning work on images? Explain the role of the neural network.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. How is Deep Q Learning connected with conventional Q-learning? Explain the similarities and differences.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What is a Deep Q-Network (DQN)? Describe its architecture.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is experience replay in Deep Q Learning? Why is it used?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is the target network in DQN? How does it stabilize training?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What are the advantages of Deep Q Learning over tabular Q-learning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. Explain the steps to train a Deep Q-Network for a simple game.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. What are the challenges of applying Deep Q Learning to image-based tasks?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Compare Q-learning and Deep Q Learning in a table.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit14">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 14</div>
+          <h2 class="unit-title">Making Comparisons and Basic Calculation — Word Vectors, Attention and the Transformer: Making comparisons and basic calculation — word vectors + interpretation, relationships/inner products between word vectors, attention mechanism, queries/keys/values, self-attention + positional encodings, attention-based sequence encoder, encoder-decoder coupling, cross attention, multi-head attention, complete Transformer network</h2>
+          <span class="unit-count" id="count-unit14"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What are word vectors? How do they represent the meaning of words?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Explain the relationships between word vectors with an example (for example, king − man + woman = queen).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What is the inner product between two word vectors? Find the inner product of (1, 2, 3) and (4, 5, 6).</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What intuition does the inner product of two word vectors give about their meaning? What does a high value mean?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the attention mechanism? Why was it introduced in sequence models?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p1">Must-prepare</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What are queries, keys and values in an attention network? Explain the role of each.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. What is self-attention? Explain how an attention-based sequence encoder uses it.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What are positional encodings? Why does the Transformer need them?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. Explain cross attention in a sequence-to-sequence model. How does it couple the encoder and the decoder?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p2">Likely</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What is multi-head attention? Describe the complete Transformer network and the flow of data through it.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>DECAP515 — Fundamentals of Machine Learning · Question Bank · 14 Units</p>
+    <p class="footer-note">Syllabus-based predicted questions — no past paper exists for this code.</p>
+  </div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

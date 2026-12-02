@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECAP776 – Programming in Python | Question Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .site-header::after { content: 'DECAP776'; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="back-link"><span class="back-arrow">←</span> Back to Portal</a>
+      <div class="header-badge">DECAP776</div>
+      <h1 class="site-title">Programming in Python<br>Question Bank</h1>
+      <p class="site-subtitle">Mixed sources — GDINFOTECH Dec 2023 papers, the real DECAP776 photo paper, and LPU textbook review &amp; self-assessment questions, organized by unit</p>
+      <div class="paper-legend">
+        <span class="legend-label">Papers:</span>
+        <span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span>
+        <span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span>
+        <span class="tag tag-p3">GDINFOTECH General</span>
+        <span class="tag tag-p4">User Photo Paper</span>
+        <span class="tag tag-p5">Ebook Review</span>
+        <span class="tag tag-p6">Ebook Self-Assessment</span>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-bar">
+    <button class="mobile-bar-btn" id="mobileMenuBtn" aria-label="Open units menu" aria-expanded="false">☰</button>
+    <span class="mobile-bar-title">DECAP776 · Programming in Python</span>
+    <button class="mobile-bar-btn" id="mobileSearchBtn" aria-label="Search questions">🔍</button>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header"><span class="sidebar-icon">📚</span><span>Units</span><button class="nav-toggle" id="navToggle" aria-label="Close units menu">✕</button></div>
+      <div class="sidebar-body" id="sidebarBody">
+      <nav class="unit-nav" id="unitNav">
+        <a href="#unit1" class="nav-item active" data-unit="1"><span class="nav-num">01</span><span class="nav-text">Python Basics</span></a>
+<a href="#unit2" class="nav-item" data-unit="2"><span class="nav-num">02</span><span class="nav-text">Python Data Structures</span></a>
+<a href="#unit3" class="nav-item" data-unit="3"><span class="nav-num">03</span><span class="nav-text">OOP Concepts</span></a>
+<a href="#unit4" class="nav-item" data-unit="4"><span class="nav-num">04</span><span class="nav-text">More on OOP Concepts</span></a>
+<a href="#unit5" class="nav-item" data-unit="5"><span class="nav-num">05</span><span class="nav-text">Exception Handling</span></a>
+<a href="#unit6" class="nav-item" data-unit="6"><span class="nav-num">06</span><span class="nav-text">Introduction to NumPy</span></a>
+<a href="#unit7" class="nav-item" data-unit="7"><span class="nav-num">07</span><span class="nav-text">Operations on NumPy Arrays</span></a>
+<a href="#unit8" class="nav-item" data-unit="8"><span class="nav-num">08</span><span class="nav-text">NumPy Functions</span></a>
+<a href="#unit9" class="nav-item" data-unit="9"><span class="nav-num">09</span><span class="nav-text">Handling Data with Pandas</span></a>
+<a href="#unit10" class="nav-item" data-unit="10"><span class="nav-num">10</span><span class="nav-text">Data Cleanup</span></a>
+<a href="#unit11" class="nav-item" data-unit="11"><span class="nav-num">11</span><span class="nav-text">Data Visualization, Matplotlib</span></a>
+<a href="#unit12" class="nav-item" data-unit="12"><span class="nav-num">12</span><span class="nav-text">Data Visualization, Seaborn</span></a>
+<a href="#unit13" class="nav-item" data-unit="13"><span class="nav-num">13</span><span class="nav-text">Machine Learning, Introduction and Types</span></a>
+<a href="#unit14" class="nav-item" data-unit="14"><span class="nav-num">14</span><span class="nav-text">Machine Learning Algorithms</span></a>
+<a href="#unit15" class="nav-item" data-unit="15"><span class="nav-num">15</span><span class="nav-text">General</span></a>
+      </nav>
+      <div class="sidebar-stats">
+        <div class="stat-item"><span class="stat-num" id="totalQCount">0</span><span class="stat-label">Questions</span></div>
+        <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">Papers</span></div>
+        <div class="stat-item"><span class="stat-num">15</span><span class="stat-label">Units</span></div>
+      </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search questions…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" title="Clear">✕</button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All Papers</button>
+<button class="chip" data-filter="p1">GDINFOTECH Dec-2023 P1</button>
+<button class="chip" data-filter="p2">GDINFOTECH Dec-2023 P2</button>
+<button class="chip" data-filter="p3">GDINFOTECH General</button>
+<button class="chip" data-filter="p4">User Photo Paper</button>
+<button class="chip" data-filter="p5">Ebook Review</button>
+<button class="chip" data-filter="p6">Ebook Self-Assessment</button>
+        </div>
+      </div>
+      <div class="papers-strip">
+        <span class="papers-strip-label">Original papers:</span>
+        
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <span>🔎</span><br>No questions match your search.
+      </div>
+      <section class="unit-section" id="unit1">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 1</div>
+          <h2 class="unit-title">Python Basics: introduction, data types and operators, control statements, functions</h2>
+          <span class="unit-count" id="count-unit1"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(a) Who and where was the Python programming language invented?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q2. What is Python Programming language? Explain its characteristics, advantages and disadvantages.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q5. What is the difference between Python and C language?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What do you mean by binary operators?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What do you mean by operators and its types, explain with suitable example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. What is the main difference between Python 2 and Python 3?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. How do you convert a string to an integer in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How do you create a multi-line comment in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. What is the purpose of the `pass` statement in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Explain the difference between `break`, `continue`, and `pass` statements.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. How can you make a function return multiple values in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q12</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Write down steps to download and install python.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q13</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Write down challenges used in installing python.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q14</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain all python data types.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q15</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain control statements in python.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q16</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What is Python? What is the benefit of using python.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit2">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 2</div>
+          <h2 class="unit-title">Python Data Structures: strings, lists, sets, tuples and dictionaries</h2>
+          <span class="unit-count" id="count-unit2"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. What are the mutable and immutable data types in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What is slicing and how would you slice a list to only include its last three items?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. How do you check if a key exists in a dictionary?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>11. What is the difference between deep and shallow copy in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>(a) Discuss various string manipulation techniques.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q8. What is a python Dictionary? Discuss any four built-in methods of python Dictionary.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What is the difference between list and tuples in python.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain copy(), extend(), index(), pop() and remove() method with example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>12 output-based MCQs on strings, lists, tuples, sets and dictionaries (slicing, `replace`, `len`, set/dict behaviour). Full text garbled in extraction; count verified as 12.</p>
+            </div>
+            <div class="q-repeat-note">⚠ Grouped entry — 12 output-based MCQs counted as 12 questions in the source file (full text garbled in extraction).</div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit3">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 3</div>
+          <h2 class="unit-title">OOP Concepts: OOP features, encapsulation, inheritance</h2>
+          <span class="unit-count" id="count-unit3"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2 p4">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. Why do we need Object-oriented programming?</p>
+              <p>(b) Why we need Object oriented programming?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: GDINFOTECH Dec-2023 P2 Q2; User Photo Paper (b)</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Define Encapsulation.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. Explain inheritance and its types in detail.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. Explain the concept of encapsulation in object-oriented programming.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>12. How does Python implement inheritance?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>13. What is polymorphism and how is it used in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q3. Discuss the role of access specifiers (public, private, protected) in encapsulation and their usage in Python, including the concept of name mangling.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What do you understand by OOPS? Write down the code to make a python class that is empty.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Define Objects. Write down example to create an object with methods.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What do you understand by inheritance and also define types of inheritance.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Write down difference between Single level inheritance, multilevel inheritance and multiple inheritance.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q12</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Define Polymorphism. Write down python code that define use of polymorphism.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q13</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What do you understand by Encapsulation? Write down python program to demonstrate private members.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q14</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Write down difference between object-oriented programming and procedural programming.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit4">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 4</div>
+          <h2 class="unit-title">More on OOP Concepts: function overloading, operator overloading and method overriding</h2>
+          <span class="unit-count" id="count-unit4"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(c) What do you mean by operator overloading?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1 p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q3. What are the differences between function overloading and function overriding?</p>
+              <p>(c) What is the difference between method overloading and method overriding?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: GDINFOTECH Dec-2023 P1 Q3; User Photo Paper (c)</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What do you understand by method overriding, explain with suitable example?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>14. How can operator overloading be implemented in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q6. Explain how method overriding differs from method overloading and how it contributes to code extensibility and flexibility. Provide examples demonstrating method overriding in Python classes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit5">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 5</div>
+          <h2 class="unit-title">Exception Handling: catching exceptions, catching multiple exceptions, raising exceptions, custom exception</h2>
+          <span class="unit-count" id="count-unit5"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q7. (a) Write a Python program to handle a ZeroDivisionError exception when dividing a number by zero. (b) How can you install NumPy on Windows? (Part (b) is NumPy installation — see Unit 6.)</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. What do you mean by an exception?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>15. Describe the process of raising a custom exception.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>16. How do you handle multiple exceptions with a single `except` block?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>(d) Define SyntaxError and ZeroDivisionError?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Describe how actually does the python try except clause works.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Give example how to catch specific exceptions in python.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>With example explain raising exception in python.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Differentiate between try with else clause and try with finally clause with example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>In Python can a try have multiple except?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit6">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 6</div>
+          <h2 class="unit-title">Introduction to NumPy: arrays vs lists, array creation routines, arrays from existing data, indexing and slicing</h2>
+          <span class="unit-count" id="count-unit6"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(d) What are the uses of NumPy?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>2. What are the various features of NumPy? Create a NumPy array with random values.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>17. What are the benefits of using NumPy arrays over standard Python lists?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q11. Discuss any five ways of generating Numpy arrays with the help of an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain difference between indexing and slicing.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Differentiate between Arrays and lists with examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Write down advantages of NumPy arrays compared with lists.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain using arrays in python with example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p6">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p6">Ebook Self-Assessment</span></div>
+            </div>
+            <div class="q-body">
+              <p>What do you understand by Arrays? Explain difference between array and lists.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit7">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 7</div>
+          <h2 class="unit-title">Operations on NumPy Arrays: array manipulation, broadcasting, binary operators</h2>
+          <span class="unit-count" id="count-unit7"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>5. Explain numpy.bitwise_and().</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>18. How would you change the shape of a NumPy array without changing its data?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>19. What is broadcasting in the context of NumPy arrays?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>20. How do you perform element-wise multiplication of two NumPy arrays?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>(e) How array manipulation is performed in Array.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit8">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 8</div>
+          <h2 class="unit-title">NumPy Functions: mathematical functions, statistical functions, sort, search and counting functions</h2>
+          <span class="unit-count" id="count-unit8"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(e) Enlist any five trigonometric functions of NumPy.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q9. Explain various NumPy Searching functions in detail.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>1. Explain various NumPy Sorting functions with suitable example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q7. Discuss the concept of numpy.sort() function in python with the help of an example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p6">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p6">Ebook Self-Assessment</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain statistical functions in python.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p6">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p6">Ebook Self-Assessment</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain sort, search and count function in python.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit9">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 9</div>
+          <h2 class="unit-title">Handling Data with Pandas: introduction to pandas, series, DataFrame, sorting, working with csv files, operations using data frame</h2>
+          <span class="unit-count" id="count-unit9"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(f) What do you mean by pandas in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q4. What is the difference between a Series and a DataFrame?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. Write a program in Python to create a series of the first five even numbers using the pandas library.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>4. How do you merge and join DataFrames with suitable example?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>21. Describe how to sort a pandas DataFrame by multiple columns.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>23. What is the difference between a pandas Series and DataFrame?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>(f) Explain any two properties of Pandas Series?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q2. How do you use Pandas for time series analysis?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p6">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p6">Ebook Self-Assessment</span></div>
+            </div>
+            <div class="q-body">
+              <p>What do you understand by CSV file? Explain the steps to read a CSV file.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit10">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 10</div>
+          <h2 class="unit-title">Data Cleanup: investigation, matching and formatting</h2>
+          <span class="unit-count" id="count-unit10"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(g) What is data cleaning? How can it be done in Python?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(j) What are outliers?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q11. What are the steps in the data cleansing process?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. Why is data cleansing important for machine learning models?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>22. How would you handle missing data in a pandas DataFrame?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>(g) Discuss various data cleanup techniques.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q5. Discuss techniques for formatting and standardizing date and time data in Python.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What do you understand by data cleaning? Explain best practices for data cleaning.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain with code how null values stored in pandas data frames.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Difference between structured and unstructured data.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What are the effect of missing values in prediction and also explain functions that are used to handle missing values.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q12</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain following with example: (a) How to see first five rows of DataFrame in python (b) Define data profiling. (c) How to check the [text truncated in source extraction].</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit11">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 11</div>
+          <h2 class="unit-title">Data Visualization, Matplotlib: introduction to matplotlib, line plot, multiple subplots in one figure, bar chart, histogram, box and whisker plot, scatter plot, pie charts</h2>
+          <span class="unit-count" id="count-unit11"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(h) Explain Matplotlib.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q8. (a) How do we create a scatter plot in Matplotlib? (b) How do we customize the appearance of a plot in Matplotlib?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>3. Discuss the types of graphs that can be plotted using matplotlib with suitable example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>24. How do you create a bar chart using matplotlib?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>25. Explain the difference between a histogram and a box plot.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>26. How would you save a plot as an image file in matplotlib?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>28. Describe a scenario where a scatter plot is more useful than a line plot.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>(h) Discuss customization options for bar appearance in bar chart.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>(i) What are the primary objectives of data visualization?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q9. Provide code examples demonstrating how to create and customize multiple subplots for visualizing different aspects of a dataset simultaneously.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What is data visualizations? Write down benefits of Data Visualization.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q12</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Write down difference between Matplotlib and Seaborn.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q13</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain Line chart with example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q14</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>What do you understand by seaborn. Write down command to install seaborn. Explain use of seaborn with example.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q15</span>
+              <div class="q-tags"><span class="tag tag-p5">Ebook Review</span></div>
+            </div>
+            <div class="q-body">
+              <p>Explain difference between scatter plot, bar graph and histogram.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit12">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 12</div>
+          <h2 class="unit-title">Data Visualization, Seaborn: introduction to seaborn, seaborn vs matplotlib, data visualization using seaborn</h2>
+          <span class="unit-count" id="count-unit12"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(i) Write any two advantages of using Seaborn.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q6. What are the key differences between Seaborn and Matplotlib?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>27. What are the advantages of using seaborn over matplotlib?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit13">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 13</div>
+          <h2 class="unit-title">Machine Learning, Introduction and Types: introduction, types of machine learning</h2>
+          <span class="unit-count" id="count-unit13"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>6. What is machine learning? With the help of a diagram, explain the machine learning approach.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>29. What is the difference between supervised and unsupervised machine learning?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q4. Could you provide an overview of the main categories of machine learning algorithms, including supervised learning, unsupervised learning, and reinforcement learning, along with their respective objectives and typical applications?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit14">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 14</div>
+          <h2 class="unit-title">Machine Learning Algorithms: linear regression, k-nearest neighbours, decision trees, random forests, k-means clustering</h2>
+          <span class="unit-count" id="count-unit14"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q10. What are the key differences between linear regression and logistic regression?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>9. Enlist five popular algorithms of Machine Learning.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>10. What do you mean by a Training Set?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>7. (a) What is k-Means Clustering? (b) k-Means vs k-NN.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">GDINFOTECH General</span></div>
+            </div>
+            <div class="q-body">
+              <p>30. Explain how k-means clustering algorithm works.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>(j) What is the benefit of using K-NN algorithm?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">User Photo Paper</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q10. Describe the working principle of KNN and its parameters such as the number of neighbors and distance metrics. Provide a comprehensive Python code example demonstrating how to implement KNN.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p6">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p6">Ebook Self-Assessment</span></div>
+            </div>
+            <div class="q-body">
+              <p>Decision tree defined as: (MCQ) A. Flow-Chart B. Structure in which internal node represents test on an attribute, ...</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p6">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p6">Ebook Self-Assessment</span></div>
+            </div>
+            <div class="q-body">
+              <p>Choose from the following that are Decision Tree nodes? A. Decision Nodes B. End Nodes C. Chance Nodes D. ...</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p6">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p6">Ebook Self-Assessment</span></div>
+            </div>
+            <div class="q-body">
+              <p>Decision Nodes are depicted by: A. Disks B. Squares C. Circles D. Triangles.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p6">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p6">Ebook Self-Assessment</span></div>
+            </div>
+            <div class="q-body">
+              <p>Which benefit(s) of the following apply to decision trees? (Added in v2; options truncated in extraction.)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit15">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 15</div>
+          <h2 class="unit-title">General — not in the syllabus</h2>
+          <span class="unit-count" id="count-unit15"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">GDINFOTECH Dec-2023 P1</span></div>
+            </div>
+            <div class="q-body">
+              <p>(b) What do you mean by data binding?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">GDINFOTECH Dec-2023 P2</span></div>
+            </div>
+            <div class="q-body">
+              <p>8. What do you mean by data modeling?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>DECAP776 — Programming in Python · Question Bank · 15 Units</p>
+    <p class="footer-note">Mixed sources: GDINFOTECH Dec 2023 papers, the user&#x27;s DECAP776 photo paper, and LPU textbook review &amp; self-assessment questions. 142 questions in 129 cards (2 same-question pairs merged; 12 MCQs grouped in one entry).</p>
+  </div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

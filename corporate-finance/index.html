@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEFIN542 – Corporate Finance | Question Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .site-header::after { content: 'DEFIN542'; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="back-link"><span class="back-arrow">←</span> Back to Portal</a>
+      <div class="header-badge">DEFIN542</div>
+      <h1 class="site-title">Corporate<br>Finance</h1>
+      <p class="site-subtitle">Question Bank — Organized by 14 Units · 100 questions from 5 past papers</p>
+      <div class="paper-legend">
+        <span class="legend-label">Papers:</span>
+        <span class="tag tag-p1">Assignment Dec 2023</span>
+        <span class="tag tag-p2">June Exam 2023</span>
+        <span class="tag tag-p3">End Term Dec 2023</span>
+        <span class="tag tag-p4">End Term June 2024</span>
+        <span class="tag tag-p5">Undated (PNR DEF507409)</span>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-bar">
+    <button class="mobile-bar-btn" id="mobileMenuBtn" aria-label="Open units menu" aria-expanded="false">☰</button>
+    <span class="mobile-bar-title">DEFIN542 · Corporate Finance</span>
+    <button class="mobile-bar-btn" id="mobileSearchBtn" aria-label="Search questions">🔍</button>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <div class="page-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header"><span class="sidebar-icon">📚</span><span>Units</span><button class="nav-toggle" id="navToggle" aria-label="Close units menu">✕</button></div>
+      <div class="sidebar-body" id="sidebarBody">
+      <nav class="unit-nav" id="unitNav">
+        <a href="#unit1" class="nav-item active" data-unit="1"><span class="nav-num">01</span><span class="nav-text">Financial Management</span></a>
+<a href="#unit2" class="nav-item" data-unit="2"><span class="nav-num">02</span><span class="nav-text">Sources of Finance</span></a>
+<a href="#unit3" class="nav-item" data-unit="3"><span class="nav-num">03</span><span class="nav-text">Money Market Instruments</span></a>
+<a href="#unit4" class="nav-item" data-unit="4"><span class="nav-num">04</span><span class="nav-text">Time Value of Money concept</span></a>
+<a href="#unit5" class="nav-item" data-unit="5"><span class="nav-num">05</span><span class="nav-text">Investment Decisions</span></a>
+<a href="#unit6" class="nav-item" data-unit="6"><span class="nav-num">06</span><span class="nav-text">Investment Decisions</span></a>
+<a href="#unit7" class="nav-item" data-unit="7"><span class="nav-num">07</span><span class="nav-text">Cost of Capital</span></a>
+<a href="#unit8" class="nav-item" data-unit="8"><span class="nav-num">08</span><span class="nav-text">Financing Decisions</span></a>
+<a href="#unit9" class="nav-item" data-unit="9"><span class="nav-num">09</span><span class="nav-text">EBIT-EPS Analysis</span></a>
+<a href="#unit10" class="nav-item" data-unit="10"><span class="nav-num">10</span><span class="nav-text">Dividend Decisions</span></a>
+<a href="#unit11" class="nav-item" data-unit="11"><span class="nav-num">11</span><span class="nav-text">Forms of Dividend</span></a>
+<a href="#unit12" class="nav-item" data-unit="12"><span class="nav-num">12</span><span class="nav-text">Working Capital Management</span></a>
+<a href="#unit13" class="nav-item" data-unit="13"><span class="nav-num">13</span><span class="nav-text">Corporate Governance</span></a>
+<a href="#unit14" class="nav-item" data-unit="14"><span class="nav-num">14</span><span class="nav-text">Economic outlook and Business Valuation</span></a>
+      </nav>
+      <div class="sidebar-stats">
+        <div class="stat-item"><span class="stat-num" id="totalQCount">0</span><span class="stat-label">Questions</span></div>
+        <div class="stat-item"><span class="stat-num">5</span><span class="stat-label">Papers</span></div>
+        <div class="stat-item"><span class="stat-num">14</span><span class="stat-label">Units</span></div>
+      </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search questions…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" title="Clear">✕</button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All Papers</button>
+<button class="chip" data-filter="p1">Assignment Dec 2023</button>
+<button class="chip" data-filter="p2">June Exam 2023</button>
+<button class="chip" data-filter="p3">End Term Dec 2023</button>
+<button class="chip" data-filter="p4">End Term June 2024</button>
+<button class="chip" data-filter="p5">Undated (PNR DEF507409)</button>
+        </div>
+      </div>
+      <div class="papers-strip">
+        <span class="papers-strip-label">Original papers:</span>
+        
+      </div>
+      <div id="noResults" class="no-results hidden">
+        <span>🔎</span><br>No questions match your search.
+      </div>
+      <section class="unit-section" id="unit1">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 1</div>
+          <h2 class="unit-title">Financial Management: overview, evolution of finance, the basic goal: creating shareholder value, agency issues, business ethics and social responsibility.</h2>
+          <span class="unit-count" id="count-unit1"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1. Discuss the meaning of ethic? Give five strong instances when you as a responsible person are discharging ethical role as far as governance of a corporate is concerned?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q10. Question No.1 Discuss in the light of this statement the objective of modern business as in contemporary world this axiom has less relevance? Question No.2 Elaborate old concept of business in the light of above stated Axiom?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(a) Give three instances of business ethic?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q2 How is the goal of maximizing shareholder wealth better than profit maximization goal?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q4 &quot;Corporate Social Responsibility (CSR) is the word of today&#x27;s Business&quot;. Support your answer by giving five instances in the light of above statement.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(a) Explain the agency issue with respect to ethics and social responsibility in financial management</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q5 Summaries the decisions involved in financial management with suitable example</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit2">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 2</div>
+          <h2 class="unit-title">Sources of Finance: long-term and short-term sources of finance — ordinary shares, preferences shares, redeemable irredeemable debentures, Debt vs. Equity.</h2>
+          <span class="unit-count" id="count-unit2"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q2. Differentiate between debt and equity from the perspective of a company?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(a) Why preference shares are called preference shares?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(f) What do you mean by trade credit?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(b) Explain trade credit as a short term source of finance</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(a) Why preference shares are called that way?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q5 Discuss any five short term sources of finance for a business?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit3">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 3</div>
+          <h2 class="unit-title">Money Market Instruments: treasury bills, commercial papers, certificate of deposits, treasury management and treasury operations in corporate. External commercial borrowings, financing for MSMEs.</h2>
+          <span class="unit-count" id="count-unit3"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q11. List any five money market instruments to clarify the meaning of money market?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q12. Write a detailed note on Government policy to finance MSMEs.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(b) Discuss commercial paper as short term source of finance</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q11 Comment on the Indian Government financing MSMEs?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(b) What is MSMES?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q11 Write a detailed note on External Commercial Borrowings?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q10 What is the importance of External Commercial Borrowings (ECB) in current economic scenario and explain the role of ECBs in external exigencies with an example?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(b) What is money market?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit4">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 4</div>
+          <h2 class="unit-title">Time Value of Money concept: compounding and discounting, future value and present value, annuities, effective interest rates.</h2>
+          <span class="unit-count" id="count-unit4"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q15. What do you mean by time preference of money? Discuss any five logics to support time preference of money?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q16. Mohan deposited Rupees 125 at the beginning of every year for five years. Assuming rate of interest @5% per year compounder annually, find the value of this annuity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(c) What is the difference between the formula of future value of Immediate Annuity Due and Future Value of Immediate Annuity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q4 Mokan deposited Rs.1.00.000 (Rupees one lakh only) @ 8% per annum for one year. What is the mount interest is compounded:- Half Yearly Quarterly</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(c) What is the difference between the formula of future value of Annuity Due and Future Value of Annuity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q3 Suppose the interest rate is 4% a. Having $200 today is equivalent to having what amount in one year? b. Having $200 in one year is equivalent to having what amount today? c. Which would you prefer, $200 today or $200 in one year? Does your answer depend on when you need the money? Why or why not?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q10 What is the future value of annuity? Discuss the real time application of future value of annuity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(c) Determine the future value of a Rs. 1.000 investment after 5 years at 8% annual interest compounded semiannually.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(c) Define Annuity.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q2 A friend asks to borrow Rs 5500/- from you and in return will pay you Rs 5800/- in one year. If your bank is offering a 6% interest rate in deposits and loans: a. How much would you have in one year if you deposit the Rs 5500/- instead? b. How much money could you borrow today if you pay the bank Rs 5800/- in one year? c. Should you loan the money to your friend or deposit it in the bank?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q7 Mohan deposited Rs.1,00,000 (Rupees one lakh only) @ 8% per annum for one year. What is the amount; if interest is compounded:- 1. Half Yearly 2. Quarterly</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit5">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 5</div>
+          <h2 class="unit-title">Investment Decisions: capital budgeting decisions, rationale of capital budgeting, non-discounting capital budgeting techniques — payback period, profitability index, accounting rate of return.</h2>
+          <span class="unit-count" id="count-unit5"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q5. What is the payback period? Discuss selection criteria while using payback period?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(d) The initial cost of a project is Rs. 1,00,000 and cash inflows are Rupees 50,000. Rupees 60,000 respectively for first and second year. Find the pay back period in months.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q3 What the meaning of capital budgeting decision? Discuss any five examples of capital budgeting decisions?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(d) The initial cost of a project is Rs 1,00,000 and cash inflows are Rupees 50,000, Rupees 60,000 respectively for first and second year. Find the payback period in months.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(d) Explain accountng rate of return (ARR).</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit6">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 6</div>
+          <h2 class="unit-title">Investment Decisions: discounting techniques of capital budgeting — NPV, IRR, discounting payback period method, estimation of cash flows, NPV v/s IRR, risk analysis in capital budgeting — sensitivity analysis, certainty equivalent approach.</h2>
+          <span class="unit-count" id="count-unit6"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q6. Differentiate between Net Present Value (NPV) and Internal Rate of Return (IRR) as two different methods of project selection?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(d) Appraise with the certainty equivalent approach of capital budgeting for enhanced stakeholders&#x27; wealth.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q9 A project costs Rs 50,000. Expected cash inflows on this investment are Rs 2000, Rs 5000, Rs 4000 and Rs 3000 for 1st, 2nd, 3rd and 4th year respectively. Taking Internal Rate of Return (IRR) as decision criteria find out whether you will consider this project, given market capitalization rate is 10%</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(h) Differentiate between cash flow and net profit?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q3 Discuss advantages and disadvantages of NPV and IRR as appraisal techniques.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit7">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 7</div>
+          <h2 class="unit-title">Cost of Capital: meaning and concept, cost of debt, cost of equity, cost of retained earnings, calculation of WACC, international dimensions in cost of capital.</h2>
+          <span class="unit-count" id="count-unit7"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q9. What is cost of capital? Discuss component of cost of capital?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(e) List any three methods used to find the cost of equity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(e) List any two methods used to find the cost of equity?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(e) Why is determining cost of overall capital crucial for businesses?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(e) Debt is Rupees 1,00,00,000 @9% per annum. Assuming the company in the tax bracket of 40%, Find: 1. After tax percentage cost of debt 2. Actual tax advantage in Rupees</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q4 What is the weighted average cost of capital (WACC). What are the advantages of it?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit8">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 8</div>
+          <h2 class="unit-title">Financing Decisions: capital structure, theories and value of the firm — net income approach, net operating income approach, traditional approach, Modigliani Miller model, determining the optimal capital structure, checklist for capital structure decisions, costs of bankruptcy and financial distress.</h2>
+          <span class="unit-count" id="count-unit8"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q4. Differentiate between Net Income (NI) Approach and Net Operating Income (NOI) Approach as capital structure theories?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q13. What is capital structure? List theories of capital structure?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q18. What are the propositions of MM Capital structure theories? Discuss in detail?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q5 The manager of a newly incorporated Sigma Inc. is going to take capital structure decision for this Company Discuss precautions to be taken while deciding the mix of debt and equity in the capital structure of this newly formed Company?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q8 Capital structure is basically an attempt of the financial manager to capture positive financial leverage? Discuss</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: End Term Dec 2023</div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q8 Capital structure is basically an attempt of the financial manager to capture positive financial leverage? Discuss</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: June Exam 2023</div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q11 Deduce the importance and criticism of Modigilani &amp; Miller irrelevance theory with regard to over and under capitalization to an entity? Explain it with the help of real life examples.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit9">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 9</div>
+          <h2 class="unit-title">EBIT-EPS Analysis: concept of leverage, types of leverage: operating leverage, financial leverage, combined leverage.</h2>
+          <span class="unit-count" id="count-unit9"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q7. Differentiate between financial leverage and operating leverage?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q2 Differentiate between Operating Leverage and Financial Leverage?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(f) What is your opinion about financial leveraging a company with no fixed cost?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(f) Explain the relationship between operating leverage and combined leverage</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q8 A co having a total capital of Rs 10,00,000 with 60% as bonds and remaining as equity. The bonds coupon rate is 10% The expected sales of firm 20000 units @ 20 per unit, VC 10 per period, fixed operational cost = Rs 50000, calculate DOL, DFL &amp; DCL.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(f) Discuss the formula of operating leverage?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q10 A firm has sold 10,000 units of a certain product at Rs.450/- per unit. The variable cost per unit is Rs 200/-. Fixed cost is Rs 15,00,000/-. The firm has paid interest @10% on a loan of Rs 20,00,000/- Calculate (i) Degree of operating Leverage (DOL) (ii) Degree of Financial leverage (DFL) (iii) Degree of Combined Leverage (DCL)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit10">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 10</div>
+          <h2 class="unit-title">Dividend Decisions: factors determining dividend policy, theories of dividend — Gordon model, Walter model, MM Hypothesis.</h2>
+          <span class="unit-count" id="count-unit10"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q3. Discuss the term dividend policy? Also discuss types of dividend policies?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(g) What is the relationship between dividend payout ratio and retention ratio?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: Undated (PNR DEF507409)</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(h) Which is most practiced dividend policy?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q9 Write a note on the following (5 marks each): A. Gordon&#x27;s Bird in Hand Theory B. MM Hypothesis</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(g) What is the word of the mouth especially when a company declares dividend?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q5 Write a note on the following (5 marks each): A. Gordon&#x27;s Bird in Hand Theory B. MM Hypothesis</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(g) How a company&#x27;s profitability, liquidity, growth prospects, and capital requirements affect its dividend policy?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q2 Dividend policies in practice need to be replaced with investment policies for an enhanced Stakeholders management elucidate the statement with real life examples.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q3 Your company is preparing dividend policy of the company. Explain the factors which you will consider while preparing the dividend policy for enhanced returns for the stakeholders</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q10</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(g) What is the relationship between dividend payout ratio and retention ratio?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: June Exam 2023</div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q11</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q11 What is dividend policy? Discuss types of dividend policy?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit11">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 11</div>
+          <h2 class="unit-title">Forms of Dividend: cash dividend, bonus shares, stock split, stock repurchase, dividend policies in practice.</h2>
+          <span class="unit-count" id="count-unit11"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q7 Stock split has got its own advantages and limitations. Discuss</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(h) What is difference between cash dividend and stock dividend?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q9 Differentiate between stock split and stock repurchase buyback. Discuss the grounds when the above stated two strategies can respectively be used to achieve the buyback objective of wealth maximization</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(h) Explain about the different forms of dividend on the basis of mode of payment.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q8 &quot;Stock split has got its own advantages and limitations&quot;. Discuss</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit12">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 12</div>
+          <h2 class="unit-title">Working Capital Management: working capital policies, risk-return trade-off, cash management, receivables management.</h2>
+          <span class="unit-count" id="count-unit12"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1. Comment of the term tradeoff between risk and return?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q2. Working capital financing strategies means a lot to working capital manager? Discuss in the light of the statement different working capital strategies?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(i) Establish a relationship of liquidity and risk with profitability?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: End Term Dec 2023</div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q6 What do you mean by working capital? Elaborate factors that affect working caital requirement</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q10 if the chance of realization is doubtful then the credit sales is the most dangerous act ever suggested by the finance manager&quot;, Discuss the gravity of this statement.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(i) Establish a relationship of liquidity and risk with profitability?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: June Exam 2023</div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q7 &quot;If the chance of realization is doubtful then the credit sales is the most dangerous act ever suggested by the finance manager&quot;. Discuss the gravity of this statement.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q8</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q6 What do you mean by working capital? Distinguish between gross &amp; Net working capital</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q9</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q9 Discuss Matching, Aggressive and Conservative working capital financing strategies.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit13">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 13</div>
+          <h2 class="unit-title">Corporate Governance: value-based corporate culture, disclosures, transparency and accountability, corporate governance and human resource management, evaluation of performance of board of directors, succession planning, public sector undertakings and corporate governance, Insider trading, Lessons from corporate failure.</h2>
+          <span class="unit-count" id="count-unit13"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q14. What do you mean by value based culture?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q17. What is the meaning of corporate governance? Discuss how governance of a corporate can be assured?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q6 Write a detailed note on ESG governance?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(i) How does a value-based corporate culture contribute to effective corporate governance?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q4 Explain the importance of disclosures, transparency, and accountability in strengthening stakeholder trust and confidence.</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(i) Contradict &#x27;Insider trading is ethical&#x27;.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="unit-section" id="unit14">
+        <div class="unit-header">
+          <div class="unit-badge">Unit 14</div>
+          <h2 class="unit-title">Economic outlook and Business Valuation: impact of changing business environment on corporate valuation, climate change and corporate valuation, business sustainability and corporate valuation, role of environmental, social, and governance (ESG) factors in corporate valuation.</h2>
+          <span class="unit-count" id="count-unit14"></span>
+        </div>
+        <div class="questions-grid">
+          <div class="q-card" data-paper="p1">
+            <div class="q-meta">
+              <span class="q-num">Q1</span>
+              <div class="q-tags"><span class="tag tag-p1">Assignment Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q8. Discuss Role of environmental, social, and governance (ESG) factors in corporate valuation?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p2">
+            <div class="q-meta">
+              <span class="q-num">Q2</span>
+              <div class="q-tags"><span class="tag tag-p2">June Exam 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(j) What is ESG?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: End Term Dec 2023</div>
+          </div>
+          <div class="q-card" data-paper="p3">
+            <div class="q-meta">
+              <span class="q-num">Q3</span>
+              <div class="q-tags"><span class="tag tag-p3">End Term Dec 2023</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(j) What is ESG?</p>
+            </div>
+            <div class="q-repeat-note">⚠ Same / similar question also in: June Exam 2023</div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q4</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(j) Explain about the integration of ESG with traditional corporate finance strategies</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p4">
+            <div class="q-meta">
+              <span class="q-num">Q5</span>
+              <div class="q-tags"><span class="tag tag-p4">End Term June 2024</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q7 Discuss the implications of integrating sustainability principles into corporate valuation for long-term value creation and stakeholder engagement</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q6</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q1(j) State two instances of changing business environment?</p>
+            </div>
+          </div>
+          <div class="q-card" data-paper="p5">
+            <div class="q-meta">
+              <span class="q-num">Q7</span>
+              <div class="q-tags"><span class="tag tag-p5">Undated (PNR DEF507409)</span></div>
+            </div>
+            <div class="q-body">
+              <p>Q6 What is business valuation? Discuss how climate change is related with the valuation of a business?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>DEFIN542 — Corporate Finance · Question Bank · 14 Units</p>
+    <p class="footer-note">100 questions, 5 papers x 20. Unit assignment is best-fit by syllabus topic; repeats across papers are kept as separate cards with a repeat note. Spelling kept as printed in the sources.</p>
+  </div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>
